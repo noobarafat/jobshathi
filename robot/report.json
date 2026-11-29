@@ -1,23 +1,23 @@
 {
  "run": {
-  "startedAt": "2026-11-29T09:54:25+06:00",
-  "finishedAt": "2026-11-29T09:56:06+06:00",
-  "newPostsCollected": 29,
-  "postsInFile": 1847,
-  "fileBytes": 1347295
+  "startedAt": "2026-11-29T22:28:34+06:00",
+  "finishedAt": "2026-11-29T22:32:54+06:00",
+  "newPostsCollected": 111,
+  "postsInFile": 1926,
+  "fileBytes": 1393271
  },
  "size": {
-  "fileBytes": 1347295,
-  "downloadBytes": 209263,
+  "fileBytes": 1393271,
+  "downloadBytes": 212465,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 29,
-  "alljobs": 0,
+  "nextjobz": 38,
+  "alljobs": 69,
   "remote": 0,
-  "sr-polygon": 0,
-  "sr-nagorik": 0,
+  "sr-polygon": 3,
+  "sr-nagorik": 1,
   "sr-gigalogy": 0,
   "sr-niftycoders": 0,
   "sr-portonics": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 313,
-  "NextJobz": 1454,
+  "Alljobs (Teletalk)": 382,
+  "NextJobz": 1464,
   "SmartRecruiters": 38,
   "Remote OK": 3,
   "Jobicy": 3,
@@ -43,13 +43,13 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 40,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 27,
+  "merged": 28,
   "no_title": 0,
-  "closed_on_company_board": 0,
+  "closed_on_company_board": 4,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 29
+   "collected": 38
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 0
+   "collected": 69
   },
   {
    "id": "remote",
@@ -85,7 +85,7 @@
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
    "listed": 8,
-   "collected": 0
+   "collected": 3
   },
   {
    "id": "sr-nagorik",
@@ -93,7 +93,7 @@
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
    "listed": 10,
-   "collected": 0
+   "collected": 1
   },
   {
    "id": "sr-gigalogy",
@@ -223,19 +223,19 @@
   }
  ],
  "keywords": {
-  "postsRead": 29,
-  "postsWithSkills": 28,
+  "postsRead": 42,
+  "postsWithSkills": 36,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 121,
+  "withoutPlace": 190,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 121
+  "stillWithoutPlace": 190
  },
  "slim": {
-  "websiteLeftOut": 19,
-  "educationShortened": 3,
+  "websiteLeftOut": 93,
+  "educationShortened": 6,
   "educationLeftLong": 7,
   "keptLongToKeepMatching": 7,
   "skillsMovedToKeywords": 0
@@ -294,12 +294,13 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 32,
-  "alljobs.teletalk.com.bd": 3,
+  "nextjobz.com.bd": 41,
+  "alljobs.teletalk.com.bd": 72,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
   "careers.smartrecruiters.com": 13,
+  "jobs.smartrecruiters.com": 4,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -311,11 +312,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1847,
-  "engineReadMs": 1027,
+  "postsRead": 1926,
+  "engineReadMs": 1223,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 313,
-   "NextJobz": 1454,
+   "Alljobs (Teletalk)": 382,
+   "NextJobz": 1464,
    "SmartRecruiters": 38,
    "Remote OK": 3,
    "Jobicy": 3,
@@ -325,9 +326,9 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1350,
-   "keyword": 269,
-   "category": 199,
+   "title": 1391,
+   "category": 216,
+   "keyword": 290,
    "skills": 12,
    "none": 3,
    "spelling": 14
@@ -354,89 +355,89 @@
    ]
   },
   "noRoleFound": {
-   "count": 254,
+   "count": 271,
    "percent": 14
   },
   "noLocationFound": {
-   "count": 137,
-   "percent": 7,
+   "count": 151,
+   "percent": 8,
    "examples": [
     {
-     "title": "1st Class Master",
-     "company": "Bangladesh Inland Water Transport Corporation BIWTC",
+     "title": "Security Guard (RMS V-Dvn)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "2nd Class Master",
-     "company": "Bangladesh Inland Water Transport Corporation BIWTC",
+     "title": "Office Sohayak(MLSS) (Circle Office)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Linegang Lascar",
-     "company": "Bangladesh Inland Water Transport Corporation BIWTC",
+     "title": "Satmudrakkharik-cum-Computer Operator (Stenotypist) (Circle Office)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Deputy Marine Superintendent",
-     "company": "Bangladesh Inland Water Transport Corporation BIWTC",
+     "title": "Office Sohayak(MLSS) (RMS V Dvn)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Security Guard",
-     "company": "Bangladesh Export Processing Zones Authority(BEPZA)",
+     "title": "Mail Carrier (RMS V Dvn)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Office Sohayok",
-     "company": "Bangladesh Export Processing Zones Authority(BEPZA)",
+     "title": "Upper Division Assistant (Circle Office)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Security Officer",
-     "company": "Bangladesh Export Processing Zones Authority(BEPZA)",
+     "title": "Cashier (Circle Office)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Office Assistant Cum-Computer Typist",
-     "company": "Bangladesh Competition Commission(CCB)",
+     "title": "Office Assistant-cum-Computer Mudrakkharik (Circle Office)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Personal Assistant",
-     "company": "Bangladesh Competition Commission(CCB)",
+     "title": "Stamp Vendor (RMS V Dvn)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Assistant Manager (Accounts)",
-     "company": "Bangladesh Petroleum Corporation(BPC)",
+     "title": "Cleaner (Sweeper) (RMS V-Dvn)",
+     "company": "Office of the Postmaster General, Central Circle(PMGCC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 407,
-   "percent": 22
+   "count": 479,
+   "percent": 25
   },
   "noSkillFound": {
-   "count": 378,
-   "percent": 20
+   "count": 448,
+   "percent": 23
   },
   "noDeadline": {
    "count": 79,
    "percent": 4
   },
   "noSalary": {
-   "count": 1733,
+   "count": 1809,
    "percent": 94
   },
   "topUnclassifiedTitles": [
