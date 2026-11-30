@@ -1,23 +1,23 @@
 {
  "run": {
-  "startedAt": "2026-11-29T22:28:34+06:00",
-  "finishedAt": "2026-11-29T22:32:54+06:00",
-  "newPostsCollected": 111,
-  "postsInFile": 1926,
-  "fileBytes": 1393271
+  "startedAt": "2026-11-30T10:28:25+06:00",
+  "finishedAt": "2026-11-30T10:33:50+06:00",
+  "newPostsCollected": 140,
+  "postsInFile": 2031,
+  "fileBytes": 1474881
  },
  "size": {
-  "fileBytes": 1393271,
-  "downloadBytes": 212465,
+  "fileBytes": 1474881,
+  "downloadBytes": 224440,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 38,
-  "alljobs": 69,
+  "nextjobz": 127,
+  "alljobs": 14,
   "remote": 0,
-  "sr-polygon": 3,
-  "sr-nagorik": 1,
+  "sr-polygon": 0,
+  "sr-nagorik": 0,
   "sr-gigalogy": 0,
   "sr-niftycoders": 0,
   "sr-portonics": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 382,
-  "NextJobz": 1464,
+  "Alljobs (Teletalk)": 396,
+  "NextJobz": 1555,
   "SmartRecruiters": 38,
   "Remote OK": 3,
   "Jobicy": 3,
@@ -43,15 +43,15 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 2,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 28,
+  "merged": 33,
   "no_title": 0,
-  "closed_on_company_board": 4,
+  "closed_on_company_board": 0,
   "source_switched_off": 0,
-  "held_for_review": 0,
+  "held_for_review": 1,
   "over_size_limit": 0
  },
  "sourceFailures": {},
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 38
+   "collected": 127
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 69
+   "collected": 14
   },
   {
    "id": "remote",
@@ -85,7 +85,7 @@
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
    "listed": 8,
-   "collected": 3
+   "collected": 0
   },
   {
    "id": "sr-nagorik",
@@ -93,7 +93,7 @@
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
    "listed": 10,
-   "collected": 1
+   "collected": 0
   },
   {
    "id": "sr-gigalogy",
@@ -223,22 +223,22 @@
   }
  ],
  "keywords": {
-  "postsRead": 42,
-  "postsWithSkills": 36,
+  "postsRead": 127,
+  "postsWithSkills": 101,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 190,
+  "withoutPlace": 197,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 190
+  "stillWithoutPlace": 197
  },
  "slim": {
-  "websiteLeftOut": 93,
-  "educationShortened": 6,
+  "websiteLeftOut": 94,
+  "educationShortened": 22,
   "educationLeftLong": 7,
   "keptLongToKeepMatching": 7,
-  "skillsMovedToKeywords": 0
+  "skillsMovedToKeywords": 6
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -291,16 +291,24 @@
    "url": "https://nextjobz.com.bd/jobs/assistant-executive-accounts-finance-abg-sports-city-dhaka-IJOB202676729",
    "why": "asks candidates for money (rule)",
    "since": "2026-11-17"
+  },
+  {
+   "id": "nextjobz:IJOB202686776",
+   "title": "Sales (Petroleum Products, CNG, LPG & Industrial Gas - Oxygen)",
+   "company": "Anvir Bashundhara Group",
+   "source": "NextJobz",
+   "url": "https://nextjobz.com.bd/jobs/sales-petroleum-products-cng-lpg-industrial-gas-oxygen-anywhere-in-bangladesh-IJOB202686776",
+   "why": "asks candidates for money (rule)",
+   "since": "2026-11-30"
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 41,
-  "alljobs.teletalk.com.bd": 72,
+  "nextjobz.com.bd": 130,
+  "alljobs.teletalk.com.bd": 17,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
   "careers.smartrecruiters.com": 13,
-  "jobs.smartrecruiters.com": 4,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -312,11 +320,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1926,
-  "engineReadMs": 1223,
+  "postsRead": 2031,
+  "engineReadMs": 1702,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 382,
-   "NextJobz": 1464,
+   "Alljobs (Teletalk)": 396,
+   "NextJobz": 1555,
    "SmartRecruiters": 38,
    "Remote OK": 3,
    "Jobicy": 3,
@@ -326,10 +334,10 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1391,
-   "category": 216,
-   "keyword": 290,
-   "skills": 12,
+   "title": 1459,
+   "category": 224,
+   "keyword": 317,
+   "skills": 14,
    "none": 3,
    "spelling": 14
   },
@@ -355,11 +363,11 @@
    ]
   },
   "noRoleFound": {
-   "count": 271,
+   "count": 289,
    "percent": 14
   },
   "noLocationFound": {
-   "count": 151,
+   "count": 159,
    "percent": 8,
    "examples": [
     {
@@ -425,11 +433,11 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 479,
+   "count": 500,
    "percent": 25
   },
   "noSkillFound": {
-   "count": 448,
+   "count": 466,
    "percent": 23
   },
   "noDeadline": {
@@ -437,7 +445,7 @@
    "percent": 4
   },
   "noSalary": {
-   "count": 1809,
+   "count": 1914,
    "percent": 94
   },
   "topUnclassifiedTitles": [
