@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-01T02:28:59+06:00",
-  "finishedAt": "2026-12-01T02:35:36+06:00",
-  "newPostsCollected": 178,
-  "postsInFile": 1959,
-  "fileBytes": 1428201
+  "startedAt": "2026-12-01T18:07:36+06:00",
+  "finishedAt": "2026-12-01T18:11:57+06:00",
+  "newPostsCollected": 106,
+  "postsInFile": 1987,
+  "fileBytes": 1444750
  },
  "size": {
-  "fileBytes": 1428201,
-  "downloadBytes": 217774,
+  "fileBytes": 1444750,
+  "downloadBytes": 219955,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 108,
-  "alljobs": 69,
+  "nextjobz": 50,
+  "alljobs": 55,
   "remote": 1,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -22,7 +22,7 @@
   "sr-niftycoders": 0,
   "sr-portonics": 0,
   "sr-optimizely": 0,
-  "lever-fieldnation": 1,
+  "lever-fieldnation": 0,
   "ft-shikho": 0,
   "ft-technext": 0,
   "ft-6sense": 0,
@@ -32,18 +32,18 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 367,
+  "Alljobs (Teletalk)": 388,
   "Himalayas": 2,
-  "NextJobz": 1510,
+  "NextJobz": 1516,
+  "Jobicy": 4,
   "Lever": 11,
   "SmartRecruiters": 38,
   "Remote OK": 3,
-  "Jobicy": 3,
   "Trakstar Hire": 3,
   "Freshteam": 22
  },
  "removed": {
-  "expired": 187,
+  "expired": 15,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
@@ -51,7 +51,7 @@
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
-  "held_for_review": 1,
+  "held_for_review": 0,
   "over_size_limit": 0
  },
  "sourceFailures": {},
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 108
+   "collected": 50
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 69
+   "collected": 55
   },
   {
    "id": "remote",
@@ -133,7 +133,7 @@
    "enabled": true,
    "how": "public postings API",
    "listed": 11,
-   "collected": 1
+   "collected": 0
   },
   {
    "id": "ft-shikho",
@@ -223,22 +223,22 @@
   }
  ],
  "keywords": {
-  "postsRead": 109,
-  "postsWithSkills": 86,
+  "postsRead": 50,
+  "postsWithSkills": 48,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 259,
+  "withoutPlace": 223,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 259
+  "stillWithoutPlace": 223
  },
  "slim": {
-  "websiteLeftOut": 82,
-  "educationShortened": 25,
+  "websiteLeftOut": 56,
+  "educationShortened": 5,
   "educationLeftLong": 7,
   "keptLongToKeepMatching": 7,
-  "skillsMovedToKeywords": 3
+  "skillsMovedToKeywords": 0
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -312,8 +312,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 111,
-  "alljobs.teletalk.com.bd": 72,
+  "nextjobz.com.bd": 53,
+  "alljobs.teletalk.com.bd": 58,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -329,26 +329,26 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1959,
-  "engineReadMs": 1496,
+  "postsRead": 1987,
+  "engineReadMs": 1108,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 367,
+   "Alljobs (Teletalk)": 388,
    "Himalayas": 2,
-   "NextJobz": 1510,
+   "NextJobz": 1516,
+   "Jobicy": 4,
    "Lever": 11,
    "SmartRecruiters": 38,
    "Remote OK": 3,
-   "Jobicy": 3,
    "Trakstar Hire": 3,
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1417,
-   "category": 197,
-   "keyword": 316,
+   "title": 1434,
+   "category": 205,
+   "spelling": 13,
+   "keyword": 317,
    "skills": 15,
-   "none": 3,
-   "spelling": 11
+   "none": 3
   },
   "noFieldFound": {
    "count": 3,
@@ -372,7 +372,7 @@
    ]
   },
   "noRoleFound": {
-   "count": 265,
+   "count": 274,
    "percent": 14
   },
   "noLocationFound": {
@@ -442,19 +442,19 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 482,
+   "count": 505,
    "percent": 25
   },
   "noSkillFound": {
-   "count": 437,
-   "percent": 22
+   "count": 456,
+   "percent": 23
   },
   "noDeadline": {
-   "count": 80,
+   "count": 81,
    "percent": 4
   },
   "noSalary": {
-   "count": 1864,
+   "count": 1891,
    "percent": 95
   },
   "topUnclassifiedTitles": [
