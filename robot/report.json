@@ -1,28 +1,28 @@
 {
  "run": {
-  "startedAt": "2026-12-01T18:07:36+06:00",
-  "finishedAt": "2026-12-01T18:11:57+06:00",
-  "newPostsCollected": 106,
-  "postsInFile": 1987,
-  "fileBytes": 1444750
+  "startedAt": "2026-12-02T10:55:49+06:00",
+  "finishedAt": "2026-12-02T11:01:16+06:00",
+  "newPostsCollected": 143,
+  "postsInFile": 2019,
+  "fileBytes": 1469902
  },
  "size": {
-  "fileBytes": 1444750,
-  "downloadBytes": 219955,
+  "fileBytes": 1469902,
+  "downloadBytes": 224367,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 50,
-  "alljobs": 55,
-  "remote": 1,
+  "nextjobz": 93,
+  "alljobs": 49,
+  "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
   "sr-niftycoders": 0,
   "sr-portonics": 0,
   "sr-optimizely": 0,
-  "lever-fieldnation": 0,
+  "lever-fieldnation": 1,
   "ft-shikho": 0,
   "ft-technext": 0,
   "ft-6sense": 0,
@@ -32,9 +32,9 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 388,
+  "NextJobz": 1533,
+  "Alljobs (Teletalk)": 403,
   "Himalayas": 2,
-  "NextJobz": 1516,
   "Jobicy": 4,
   "Lever": 11,
   "SmartRecruiters": 38,
@@ -43,13 +43,13 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 15,
+  "expired": 47,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
   "merged": 63,
   "no_title": 0,
-  "closed_on_company_board": 0,
+  "closed_on_company_board": 1,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,19 +60,19 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 50
+   "collected": 93
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 55
+   "collected": 49
   },
   {
    "id": "remote",
    "type": "remote_boards",
    "enabled": true,
-   "collected": 1
+   "collected": 0
   },
   {
    "id": "companies",
@@ -133,7 +133,7 @@
    "enabled": true,
    "how": "public postings API",
    "listed": 11,
-   "collected": 0
+   "collected": 1
   },
   {
    "id": "ft-shikho",
@@ -223,8 +223,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 50,
-  "postsWithSkills": 48,
+  "postsRead": 94,
+  "postsWithSkills": 86,
   "ran": true
  },
  "governmentPlaces": {
@@ -234,10 +234,10 @@
   "stillWithoutPlace": 223
  },
  "slim": {
-  "websiteLeftOut": 56,
-  "educationShortened": 5,
-  "educationLeftLong": 7,
-  "keptLongToKeepMatching": 7,
+  "websiteLeftOut": 77,
+  "educationShortened": 12,
+  "educationLeftLong": 8,
+  "keptLongToKeepMatching": 8,
   "skillsMovedToKeywords": 0
  },
  "repaired": {
@@ -312,8 +312,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 53,
-  "alljobs.teletalk.com.bd": 58,
+  "nextjobz.com.bd": 96,
+  "alljobs.teletalk.com.bd": 52,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -329,12 +329,12 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1987,
-  "engineReadMs": 1108,
+  "postsRead": 2019,
+  "engineReadMs": 1310,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 388,
+   "NextJobz": 1533,
+   "Alljobs (Teletalk)": 403,
    "Himalayas": 2,
-   "NextJobz": 1516,
    "Jobicy": 4,
    "Lever": 11,
    "SmartRecruiters": 38,
@@ -343,17 +343,22 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1434,
-   "category": 205,
-   "spelling": 13,
-   "keyword": 317,
-   "skills": 15,
-   "none": 3
+   "title": 1459,
+   "category": 209,
+   "spelling": 12,
+   "keyword": 319,
+   "skills": 16,
+   "none": 4
   },
   "noFieldFound": {
-   "count": 3,
+   "count": 4,
    "percent": 0,
    "examples": [
+    {
+     "title": "Senior Product Manager, Vendor Products",
+     "company": "Field Nation",
+     "source": "Lever"
+    },
     {
      "title": "Associate, Payment Integrity",
      "company": "Oscar Health",
@@ -372,7 +377,7 @@
    ]
   },
   "noRoleFound": {
-   "count": 274,
+   "count": 279,
    "percent": 14
   },
   "noLocationFound": {
@@ -442,11 +447,11 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 505,
-   "percent": 25
+   "count": 519,
+   "percent": 26
   },
   "noSkillFound": {
-   "count": 456,
+   "count": 470,
    "percent": 23
   },
   "noDeadline": {
@@ -454,10 +459,21 @@
    "percent": 4
   },
   "noSalary": {
-   "count": 1891,
+   "count": 1923,
    "percent": 95
   },
   "topUnclassifiedTitles": [
+   {
+    "title": "Senior Product Manager, Vendor Products",
+    "count": 1,
+    "sources": [
+     "Lever"
+    ],
+    "portalCategory": [
+     "Product"
+    ],
+    "suggestion": "add \"senior product manager, vendor products\" to syn of role \"social\" (Social Media Manager) in src/taxonomy.js"
+   },
    {
     "title": "Associate, Payment Integrity",
     "count": 1,
