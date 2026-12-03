@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-03T00:27:28+06:00",
-  "finishedAt": "2026-12-03T00:31:09+06:00",
-  "newPostsCollected": 90,
-  "postsInFile": 1926,
-  "fileBytes": 1405986
+  "startedAt": "2026-12-03T15:23:08+06:00",
+  "finishedAt": "2026-12-03T15:28:39+06:00",
+  "newPostsCollected": 142,
+  "postsInFile": 2007,
+  "fileBytes": 1462955
  },
  "size": {
-  "fileBytes": 1405986,
-  "downloadBytes": 215684,
+  "fileBytes": 1462955,
+  "downloadBytes": 224300,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 56,
-  "alljobs": 34,
+  "nextjobz": 82,
+  "alljobs": 60,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "NextJobz": 1485,
-  "Alljobs (Teletalk)": 358,
+  "Alljobs (Teletalk)": 384,
+  "NextJobz": 1540,
   "Himalayas": 2,
   "Jobicy": 4,
   "Lever": 11,
@@ -43,11 +43,11 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 124,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 59,
+  "merged": 61,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 56
+   "collected": 82
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 34
+   "collected": 60
   },
   {
    "id": "remote",
@@ -223,22 +223,22 @@
   }
  ],
  "keywords": {
-  "postsRead": 56,
-  "postsWithSkills": 44,
+  "postsRead": 82,
+  "postsWithSkills": 76,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 223,
+  "withoutPlace": 237,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 223
+  "stillWithoutPlace": 237
  },
  "slim": {
-  "websiteLeftOut": 52,
-  "educationShortened": 11,
+  "websiteLeftOut": 82,
+  "educationShortened": 12,
   "educationLeftLong": 6,
   "keptLongToKeepMatching": 6,
-  "skillsMovedToKeywords": 4
+  "skillsMovedToKeywords": 2
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -312,8 +312,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 59,
-  "alljobs.teletalk.com.bd": 37,
+  "nextjobz.com.bd": 85,
+  "alljobs.teletalk.com.bd": 63,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -329,11 +329,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1926,
-  "engineReadMs": 1196,
+  "postsRead": 2007,
+  "engineReadMs": 1167,
   "postsPerSource": {
-   "NextJobz": 1485,
-   "Alljobs (Teletalk)": 358,
+   "Alljobs (Teletalk)": 384,
+   "NextJobz": 1540,
    "Himalayas": 2,
    "Jobicy": 4,
    "Lever": 11,
@@ -343,11 +343,11 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1369,
-   "category": 214,
+   "title": 1419,
+   "spelling": 13,
+   "keyword": 329,
+   "category": 227,
    "skills": 15,
-   "keyword": 312,
-   "spelling": 12,
    "none": 4
   },
   "noFieldFound": {
@@ -377,89 +377,89 @@
    ]
   },
   "noRoleFound": {
-   "count": 283,
+   "count": 297,
    "percent": 15
   },
   "noLocationFound": {
-   "count": 133,
+   "count": 150,
    "percent": 7,
    "examples": [
     {
-     "title": "Principal (Lower Secondary School)",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Telephone Engineer",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Secondary School: Assistant Teacher (Social Science)",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Field Officer",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Secondary School: Assistant Teacher (Hindu Religious Studies)",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Stenographer-cum-Computer Operator",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Primary School: Assistant Teacher (Islamic Studies)",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Accountant-cum-Cashier",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Secondary School: Assistant Teacher (Islamic Studies)",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Photographer",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Primary School: Assistant Teacher (English)",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Wireless Operator",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Secondary School: Assistant Teacher Science (Chemistry)",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Office Assistant-cum-Computer Typist",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Primary School: Assistant Teacher (Mathematics)",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Driver",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Cashier",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Field Staff",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Secondary School: Assistant Teacher (Bangla)",
-     "company": "Bangladesh Institute of Administration and Management Foundation(BIAM)",
+     "title": "Assistant Director",
+     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 484,
-   "percent": 25
+   "count": 514,
+   "percent": 26
   },
   "noSkillFound": {
-   "count": 426,
-   "percent": 22
+   "count": 452,
+   "percent": 23
   },
   "noDeadline": {
    "count": 81,
    "percent": 4
   },
   "noSalary": {
-   "count": 1826,
+   "count": 1907,
    "percent": 95
   },
   "topUnclassifiedTitles": [
