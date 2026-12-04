@@ -1,19 +1,19 @@
 {
  "run": {
-  "startedAt": "2026-12-04T17:39:27+06:00",
-  "finishedAt": "2026-12-04T17:42:13+06:00",
-  "newPostsCollected": 62,
-  "postsInFile": 1991,
-  "fileBytes": 1456115
+  "startedAt": "2026-12-04T22:21:23+06:00",
+  "finishedAt": "2026-12-04T22:24:13+06:00",
+  "newPostsCollected": 63,
+  "postsInFile": 1992,
+  "fileBytes": 1456854
  },
  "size": {
-  "fileBytes": 1456115,
-  "downloadBytes": 225345,
+  "fileBytes": 1456854,
+  "downloadBytes": 225526,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 28,
+  "nextjobz": 29,
   "alljobs": 34,
   "remote": 0,
   "sr-polygon": 0,
@@ -33,7 +33,7 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 375,
-  "NextJobz": 1534,
+  "NextJobz": 1535,
   "Himalayas": 2,
   "Jobicy": 4,
   "Lever": 11,
@@ -60,7 +60,7 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 28
+   "collected": 29
   },
   {
    "id": "alljobs",
@@ -223,8 +223,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 28,
-  "postsWithSkills": 27,
+  "postsRead": 29,
+  "postsWithSkills": 28,
   "ran": true
  },
  "governmentPlaces": {
@@ -234,8 +234,8 @@
   "stillWithoutPlace": 228
  },
  "slim": {
-  "websiteLeftOut": 30,
-  "educationShortened": 4,
+  "websiteLeftOut": 31,
+  "educationShortened": 5,
   "educationLeftLong": 6,
   "keptLongToKeepMatching": 6,
   "skillsMovedToKeywords": 0
@@ -312,7 +312,7 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 31,
+  "nextjobz.com.bd": 32,
   "alljobs.teletalk.com.bd": 37,
   "jobicy.com": 1,
   "remoteok.com": 1,
@@ -329,11 +329,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1991,
-  "engineReadMs": 1166,
+  "postsRead": 1992,
+  "engineReadMs": 1004,
   "postsPerSource": {
    "Alljobs (Teletalk)": 375,
-   "NextJobz": 1534,
+   "NextJobz": 1535,
    "Himalayas": 2,
    "Jobicy": 4,
    "Lever": 11,
@@ -345,7 +345,7 @@
   "classifiedHow": {
    "title": 1392,
    "spelling": 14,
-   "keyword": 333,
+   "keyword": 334,
    "category": 232,
    "skills": 16,
    "none": 4
@@ -448,7 +448,7 @@
   },
   "noExperienceLevel": {
    "count": 488,
-   "percent": 25
+   "percent": 24
   },
   "noSkillFound": {
    "count": 430,

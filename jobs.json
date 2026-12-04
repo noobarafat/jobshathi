@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T17:39:27+06:00",
- "count": 1991,
+ "updatedAt": "2026-12-04T22:21:23+06:00",
+ "count": 1992,
  "jobs": [
   {
    "id": "alljobs:GJOB15638",
@@ -1646,6 +1646,23 @@
    "source": "NextJobz",
    "url": "https://nextjobz.com.bd/jobs/senior-executiveassistant-manager-sales-IJOB202688061",
    "logo": "https://nextjobz.com.bd/api/Document/DownloadFile?id=V8o78hnsRr"
+  },
+  {
+   "id": "nextjobz:IJOB202688069",
+   "title": "Frontend Development Intern (PAID)",
+   "company": "Lighthouse Business Consulting Limited",
+   "cat": "Information Technology (IT) / Software / Telecommunication",
+   "loc": "Dhaka, Bangladesh",
+   "type": "Internship",
+   "salary": "Tk. 10000",
+   "exp": "0 to 2 years",
+   "req": "Android, ERP, Figma, Flutter, React, UI/UX Design, PHP, Laravel, NET Core, C#, MySQL, MSSQL, JavaScript, Mobile app development",
+   "postedAt": "2026-12-03",
+   "deadline": "2027-01-10",
+   "vacancies": 2,
+   "source": "NextJobz",
+   "url": "https://nextjobz.com.bd/jobs/frontend-development-intern-paid-IJOB202688069",
+   "logo": "https://nextjobz.com.bd/api/Document/DownloadFile?id=Lv2l6sPxon"
   },
   {
    "id": "nextjobz:IJOB202687716",
