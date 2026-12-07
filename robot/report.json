@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-06T22:33:50+06:00",
-  "finishedAt": "2026-12-06T22:37:51+06:00",
-  "newPostsCollected": 100,
-  "postsInFile": 1943,
-  "fileBytes": 1422189
+  "startedAt": "2026-12-07T10:31:27+06:00",
+  "finishedAt": "2026-12-07T10:35:36+06:00",
+  "newPostsCollected": 104,
+  "postsInFile": 1950,
+  "fileBytes": 1434956
  },
  "size": {
-  "fileBytes": 1422189,
-  "downloadBytes": 220176,
+  "fileBytes": 1434956,
+  "downloadBytes": 222936,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 62,
-  "alljobs": 38,
+  "nextjobz": 70,
+  "alljobs": 34,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,24 +32,24 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 369,
-  "NextJobz": 1494,
+  "Alljobs (Teletalk)": 349,
+  "NextJobz": 1522,
   "Himalayas": 2,
   "Jobicy": 4,
   "Lever": 11,
   "SmartRecruiters": 35,
-  "Remote OK": 3,
+  "Remote OK": 2,
   "Trakstar Hire": 3,
   "Freshteam": 22
  },
  "removed": {
-  "expired": 1,
-  "too_old": 0,
+  "expired": 34,
+  "too_old": 1,
   "no_apply_link": 0,
   "asks_for_money": 0,
   "merged": 62,
   "no_title": 0,
-  "closed_on_company_board": 2,
+  "closed_on_company_board": 0,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 62
+   "collected": 70
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 38
+   "collected": 34
   },
   {
    "id": "remote",
@@ -223,8 +223,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 62,
-  "postsWithSkills": 43,
+  "postsRead": 70,
+  "postsWithSkills": 63,
   "ran": true
  },
  "governmentPlaces": {
@@ -234,11 +234,11 @@
   "stillWithoutPlace": 228
  },
  "slim": {
-  "websiteLeftOut": 68,
-  "educationShortened": 32,
-  "educationLeftLong": 4,
-  "keptLongToKeepMatching": 4,
-  "skillsMovedToKeywords": 10
+  "websiteLeftOut": 53,
+  "educationShortened": 9,
+  "educationLeftLong": 5,
+  "keptLongToKeepMatching": 5,
+  "skillsMovedToKeywords": 0
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -312,8 +312,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 65,
-  "alljobs.teletalk.com.bd": 41,
+  "nextjobz.com.bd": 73,
+  "alljobs.teletalk.com.bd": 37,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -329,24 +329,24 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1943,
-  "engineReadMs": 1012,
+  "postsRead": 1950,
+  "engineReadMs": 1308,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 369,
-   "NextJobz": 1494,
+   "Alljobs (Teletalk)": 349,
+   "NextJobz": 1522,
    "Himalayas": 2,
    "Jobicy": 4,
    "Lever": 11,
    "SmartRecruiters": 35,
-   "Remote OK": 3,
+   "Remote OK": 2,
    "Trakstar Hire": 3,
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1348,
+   "title": 1347,
    "spelling": 14,
-   "category": 232,
-   "keyword": 329,
+   "category": 234,
+   "keyword": 335,
    "skills": 16,
    "none": 4
   },
@@ -377,8 +377,8 @@
    ]
   },
   "noRoleFound": {
-   "count": 301,
-   "percent": 15
+   "count": 304,
+   "percent": 16
   },
   "noLocationFound": {
    "count": 141,
@@ -447,19 +447,19 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 482,
-   "percent": 25
+   "count": 464,
+   "percent": 24
   },
   "noSkillFound": {
-   "count": 423,
-   "percent": 22
+   "count": 402,
+   "percent": 21
   },
   "noDeadline": {
-   "count": 78,
+   "count": 77,
    "percent": 4
   },
   "noSalary": {
-   "count": 1871,
+   "count": 1880,
    "percent": 96
   },
   "topUnclassifiedTitles": [
