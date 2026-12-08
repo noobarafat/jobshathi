@@ -1,21 +1,21 @@
 {
  "run": {
-  "startedAt": "2026-12-08T14:31:04+06:00",
-  "finishedAt": "2026-12-08T14:34:32+06:00",
-  "newPostsCollected": 81,
-  "postsInFile": 1993,
-  "fileBytes": 1469239
+  "startedAt": "2026-12-09T01:43:40+06:00",
+  "finishedAt": "2026-12-09T01:46:41+06:00",
+  "newPostsCollected": 71,
+  "postsInFile": 1931,
+  "fileBytes": 1422146
  },
  "size": {
-  "fileBytes": 1469239,
-  "downloadBytes": 229501,
+  "fileBytes": 1422146,
+  "downloadBytes": 222803,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
   "nextjobz": 34,
-  "alljobs": 47,
-  "remote": 0,
+  "alljobs": 36,
+  "remote": 1,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
@@ -32,22 +32,22 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 348,
-  "NextJobz": 1566,
+  "Alljobs (Teletalk)": 345,
+  "NextJobz": 1506,
+  "Remote OK": 3,
   "Himalayas": 2,
   "Jobicy": 4,
   "Lever": 11,
   "SmartRecruiters": 35,
-  "Remote OK": 2,
   "Trakstar Hire": 3,
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 71,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 64,
+  "merged": 62,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -66,13 +66,13 @@
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 47
+   "collected": 36
   },
   {
    "id": "remote",
    "type": "remote_boards",
    "enabled": true,
-   "collected": 0
+   "collected": 1
   },
   {
    "id": "companies",
@@ -224,20 +224,20 @@
  ],
  "keywords": {
   "postsRead": 34,
-  "postsWithSkills": 32,
+  "postsWithSkills": 33,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 234,
+  "withoutPlace": 235,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 234
+  "stillWithoutPlace": 235
  },
  "slim": {
-  "websiteLeftOut": 49,
-  "educationShortened": 6,
-  "educationLeftLong": 5,
-  "keptLongToKeepMatching": 5,
+  "websiteLeftOut": 39,
+  "educationShortened": 4,
+  "educationLeftLong": 4,
+  "keptLongToKeepMatching": 4,
   "skillsMovedToKeywords": 0
  },
  "repaired": {
@@ -313,7 +313,7 @@
  ],
  "pagesRead": {
   "nextjobz.com.bd": 37,
-  "alljobs.teletalk.com.bd": 50,
+  "alljobs.teletalk.com.bd": 39,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -329,24 +329,24 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1993,
-  "engineReadMs": 912,
+  "postsRead": 1931,
+  "engineReadMs": 1288,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 348,
-   "NextJobz": 1566,
+   "Alljobs (Teletalk)": 345,
+   "NextJobz": 1506,
+   "Remote OK": 3,
    "Himalayas": 2,
    "Jobicy": 4,
    "Lever": 11,
    "SmartRecruiters": 35,
-   "Remote OK": 2,
    "Trakstar Hire": 3,
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1375,
-   "keyword": 346,
-   "spelling": 13,
-   "category": 239,
+   "title": 1334,
+   "keyword": 331,
+   "category": 234,
+   "spelling": 12,
    "skills": 16,
    "none": 4
   },
@@ -377,11 +377,11 @@
    ]
   },
   "noRoleFound": {
-   "count": 309,
-   "percent": 16
+   "count": 298,
+   "percent": 15
   },
   "noLocationFound": {
-   "count": 147,
+   "count": 143,
    "percent": 7,
    "examples": [
     {
@@ -421,6 +421,12 @@
      "source": "Alljobs (Teletalk)"
     },
     {
+     "title": "Religion Counselling Officer",
+     "company": "Bangladesh Army ,Controller of Civilian Personnel(BACCP)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
      "title": "Telephone Engineer",
      "company": "Prime Minister's Office(NDR)",
      "loc": "",
@@ -437,29 +443,23 @@
      "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Accountant-cum-Cashier",
-     "company": "Prime Minister's Office(NDR)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 466,
+   "count": 453,
    "percent": 23
   },
   "noSkillFound": {
-   "count": 403,
-   "percent": 20
+   "count": 397,
+   "percent": 21
   },
   "noDeadline": {
-   "count": 77,
+   "count": 78,
    "percent": 4
   },
   "noSalary": {
-   "count": 1920,
+   "count": 1857,
    "percent": 96
   },
   "topUnclassifiedTitles": [
