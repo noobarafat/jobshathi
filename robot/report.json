@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-08T02:58:45+06:00",
-  "finishedAt": "2026-12-08T03:03:28+06:00",
-  "newPostsCollected": 120,
-  "postsInFile": 1976,
-  "fileBytes": 1459640
+  "startedAt": "2026-12-08T14:31:04+06:00",
+  "finishedAt": "2026-12-08T14:34:32+06:00",
+  "newPostsCollected": 81,
+  "postsInFile": 1993,
+  "fileBytes": 1469239
  },
  "size": {
-  "fileBytes": 1459640,
-  "downloadBytes": 228366,
+  "fileBytes": 1469239,
+  "downloadBytes": 229501,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 86,
-  "alljobs": 34,
+  "nextjobz": 34,
+  "alljobs": 47,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 335,
-  "NextJobz": 1562,
+  "Alljobs (Teletalk)": 348,
+  "NextJobz": 1566,
   "Himalayas": 2,
   "Jobicy": 4,
   "Lever": 11,
@@ -43,7 +43,7 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 30,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 86
+   "collected": 34
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 34
+   "collected": 47
   },
   {
    "id": "remote",
@@ -223,19 +223,19 @@
   }
  ],
  "keywords": {
-  "postsRead": 86,
-  "postsWithSkills": 74,
+  "postsRead": 34,
+  "postsWithSkills": 32,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 228,
+  "withoutPlace": 234,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 228
+  "stillWithoutPlace": 234
  },
  "slim": {
-  "websiteLeftOut": 69,
-  "educationShortened": 19,
+  "websiteLeftOut": 49,
+  "educationShortened": 6,
   "educationLeftLong": 5,
   "keptLongToKeepMatching": 5,
   "skillsMovedToKeywords": 0
@@ -312,8 +312,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 89,
-  "alljobs.teletalk.com.bd": 36,
+  "nextjobz.com.bd": 37,
+  "alljobs.teletalk.com.bd": 50,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -329,11 +329,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1976,
-  "engineReadMs": 1730,
+  "postsRead": 1993,
+  "engineReadMs": 912,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 335,
-   "NextJobz": 1562,
+   "Alljobs (Teletalk)": 348,
+   "NextJobz": 1566,
    "Himalayas": 2,
    "Jobicy": 4,
    "Lever": 11,
@@ -343,10 +343,10 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1361,
+   "title": 1375,
+   "keyword": 346,
    "spelling": 13,
-   "keyword": 344,
-   "category": 238,
+   "category": 239,
    "skills": 16,
    "none": 4
   },
@@ -377,13 +377,49 @@
    ]
   },
   "noRoleFound": {
-   "count": 308,
+   "count": 309,
    "percent": 16
   },
   "noLocationFound": {
-   "count": 141,
+   "count": 147,
    "percent": 7,
    "examples": [
+    {
+     "title": "Assistant Inspector",
+     "company": "Anti-Corruption Commission(ACC)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Stenographer-Cum-Computer Operator",
+     "company": "Anti-Corruption Commission(ACC)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Accountant",
+     "company": "Anti-Corruption Commission(ACC)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Cashier",
+     "company": "Anti-Corruption Commission(ACC)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Data Entry/Control Operator",
+     "company": "Anti-Corruption Commission(ACC)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Stenotypist-Cum-Computer Operator",
+     "company": "Anti-Corruption Commission(ACC)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
     {
      "title": "Telephone Engineer",
      "company": "Prime Minister's Office(NDR)",
@@ -407,51 +443,15 @@
      "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Photographer",
-     "company": "Prime Minister's Office(NDR)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Wireless Operator",
-     "company": "Prime Minister's Office(NDR)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Office Assistant-cum-Computer Typist",
-     "company": "Prime Minister's Office(NDR)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Driver",
-     "company": "Prime Minister's Office(NDR)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Field Staff",
-     "company": "Prime Minister's Office(NDR)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Assistant Director",
-     "company": "Prime Minister's Office(NDR)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 453,
+   "count": 466,
    "percent": 23
   },
   "noSkillFound": {
-   "count": 390,
+   "count": 403,
    "percent": 20
   },
   "noDeadline": {
@@ -459,7 +459,7 @@
    "percent": 4
   },
   "noSalary": {
-   "count": 1903,
+   "count": 1920,
    "percent": 96
   },
   "topUnclassifiedTitles": [
