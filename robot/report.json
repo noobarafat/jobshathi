@@ -1,28 +1,28 @@
 {
  "run": {
-  "startedAt": "2026-12-09T13:52:56+06:00",
-  "finishedAt": "2026-12-09T13:56:07+06:00",
-  "newPostsCollected": 77,
-  "postsInFile": 1945,
-  "fileBytes": 1430109
+  "startedAt": "2026-12-10T04:43:43+06:00",
+  "finishedAt": "2026-12-10T04:46:50+06:00",
+  "newPostsCollected": 75,
+  "postsInFile": 1862,
+  "fileBytes": 1365779
  },
  "size": {
-  "fileBytes": 1430109,
-  "downloadBytes": 223967,
+  "fileBytes": 1365779,
+  "downloadBytes": 213978,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 32,
-  "alljobs": 43,
-  "remote": 2,
+  "nextjobz": 35,
+  "alljobs": 34,
+  "remote": 3,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
   "sr-niftycoders": 0,
   "sr-portonics": 0,
-  "sr-optimizely": 0,
-  "lever-fieldnation": 0,
+  "sr-optimizely": 2,
+  "lever-fieldnation": 1,
   "ft-shikho": 0,
   "ft-technext": 0,
   "ft-6sense": 0,
@@ -32,19 +32,19 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 354,
-  "NextJobz": 1510,
-  "Jobicy": 5,
-  "Remote OK": 3,
+  "Alljobs (Teletalk)": 350,
+  "NextJobz": 1428,
+  "Jobicy": 4,
+  "SmartRecruiters": 37,
+  "Lever": 12,
+  "Remote OK": 4,
   "Himalayas": 2,
-  "Lever": 11,
-  "SmartRecruiters": 35,
   "Trakstar Hire": 3,
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
-  "too_old": 0,
+  "expired": 94,
+  "too_old": 1,
   "no_apply_link": 0,
   "asks_for_money": 0,
   "merged": 63,
@@ -60,19 +60,19 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 32
+   "collected": 35
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 43
+   "collected": 34
   },
   {
    "id": "remote",
    "type": "remote_boards",
    "enabled": true,
-   "collected": 2
+   "collected": 3
   },
   {
    "id": "companies",
@@ -124,16 +124,16 @@
    "type": "smartrecruiters",
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
-   "listed": 9,
-   "collected": 0
+   "listed": 11,
+   "collected": 2
   },
   {
    "id": "lever-fieldnation",
    "type": "lever",
    "enabled": true,
    "how": "public postings API",
-   "listed": 11,
-   "collected": 0
+   "listed": 12,
+   "collected": 1
   },
   {
    "id": "ft-shikho",
@@ -223,8 +223,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 32,
-  "postsWithSkills": 31,
+  "postsRead": 38,
+  "postsWithSkills": 36,
   "ran": true
  },
  "governmentPlaces": {
@@ -234,8 +234,8 @@
   "stillWithoutPlace": 239
  },
  "slim": {
-  "websiteLeftOut": 45,
-  "educationShortened": 4,
+  "websiteLeftOut": 38,
+  "educationShortened": 5,
   "educationLeftLong": 4,
   "keptLongToKeepMatching": 4,
   "skillsMovedToKeywords": 0
@@ -312,12 +312,13 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 35,
-  "alljobs.teletalk.com.bd": 46,
+  "nextjobz.com.bd": 38,
+  "alljobs.teletalk.com.bd": 37,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
-  "careers.smartrecruiters.com": 12,
+  "careers.smartrecruiters.com": 13,
+  "jobs.smartrecruiters.com": 2,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -329,31 +330,36 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1945,
-  "engineReadMs": 1115,
+  "postsRead": 1862,
+  "engineReadMs": 1089,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 354,
-   "NextJobz": 1510,
-   "Jobicy": 5,
-   "Remote OK": 3,
+   "Alljobs (Teletalk)": 350,
+   "NextJobz": 1428,
+   "Jobicy": 4,
+   "SmartRecruiters": 37,
+   "Lever": 12,
+   "Remote OK": 4,
    "Himalayas": 2,
-   "Lever": 11,
-   "SmartRecruiters": 35,
    "Trakstar Hire": 3,
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1346,
-   "keyword": 332,
-   "category": 235,
+   "title": 1286,
+   "keyword": 313,
+   "category": 231,
+   "none": 5,
    "spelling": 12,
-   "skills": 16,
-   "none": 4
+   "skills": 15
   },
   "noFieldFound": {
-   "count": 4,
+   "count": 5,
    "percent": 0,
    "examples": [
+    {
+     "title": "Business Desk Coordinator",
+     "company": "Optimizely",
+     "source": "SmartRecruiters"
+    },
     {
      "title": "Senior Product Manager, Vendor Products",
      "company": "Field Nation",
@@ -377,8 +383,8 @@
    ]
   },
   "noRoleFound": {
-   "count": 299,
-   "percent": 15
+   "count": 292,
+   "percent": 16
   },
   "noLocationFound": {
    "count": 152,
@@ -447,22 +453,33 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 460,
+   "count": 447,
    "percent": 24
   },
   "noSkillFound": {
-   "count": 407,
-   "percent": 21
+   "count": 402,
+   "percent": 22
   },
   "noDeadline": {
-   "count": 79,
+   "count": 82,
    "percent": 4
   },
   "noSalary": {
-   "count": 1869,
+   "count": 1785,
    "percent": 96
   },
   "topUnclassifiedTitles": [
+   {
+    "title": "Business Desk Coordinator",
+    "count": 1,
+    "sources": [
+     "SmartRecruiters"
+    ],
+    "portalCategory": [
+     "Information Services"
+    ],
+    "suggestion": "add \"business desk coordinator\" to syn of role \"bde\" (Business Development Executive) in src/taxonomy.js"
+   },
    {
     "title": "Senior Product Manager, Vendor Products",
     "count": 1,
