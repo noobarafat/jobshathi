@@ -1,21 +1,21 @@
 {
  "run": {
-  "startedAt": "2026-12-09T01:43:40+06:00",
-  "finishedAt": "2026-12-09T01:46:41+06:00",
-  "newPostsCollected": 71,
-  "postsInFile": 1931,
-  "fileBytes": 1422146
+  "startedAt": "2026-12-09T13:52:56+06:00",
+  "finishedAt": "2026-12-09T13:56:07+06:00",
+  "newPostsCollected": 77,
+  "postsInFile": 1945,
+  "fileBytes": 1430109
  },
  "size": {
-  "fileBytes": 1422146,
-  "downloadBytes": 222803,
+  "fileBytes": 1430109,
+  "downloadBytes": 223967,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 34,
-  "alljobs": 36,
-  "remote": 1,
+  "nextjobz": 32,
+  "alljobs": 43,
+  "remote": 2,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
@@ -32,22 +32,22 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 345,
-  "NextJobz": 1506,
+  "Alljobs (Teletalk)": 354,
+  "NextJobz": 1510,
+  "Jobicy": 5,
   "Remote OK": 3,
   "Himalayas": 2,
-  "Jobicy": 4,
   "Lever": 11,
   "SmartRecruiters": 35,
   "Trakstar Hire": 3,
   "Freshteam": 22
  },
  "removed": {
-  "expired": 71,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 62,
+  "merged": 63,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -60,19 +60,19 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 34
+   "collected": 32
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 36
+   "collected": 43
   },
   {
    "id": "remote",
    "type": "remote_boards",
    "enabled": true,
-   "collected": 1
+   "collected": 2
   },
   {
    "id": "companies",
@@ -223,18 +223,18 @@
   }
  ],
  "keywords": {
-  "postsRead": 34,
-  "postsWithSkills": 33,
+  "postsRead": 32,
+  "postsWithSkills": 31,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 235,
+  "withoutPlace": 239,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 235
+  "stillWithoutPlace": 239
  },
  "slim": {
-  "websiteLeftOut": 39,
+  "websiteLeftOut": 45,
   "educationShortened": 4,
   "educationLeftLong": 4,
   "keptLongToKeepMatching": 4,
@@ -312,8 +312,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 37,
-  "alljobs.teletalk.com.bd": 39,
+  "nextjobz.com.bd": 35,
+  "alljobs.teletalk.com.bd": 46,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -329,23 +329,23 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1931,
-  "engineReadMs": 1288,
+  "postsRead": 1945,
+  "engineReadMs": 1115,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 345,
-   "NextJobz": 1506,
+   "Alljobs (Teletalk)": 354,
+   "NextJobz": 1510,
+   "Jobicy": 5,
    "Remote OK": 3,
    "Himalayas": 2,
-   "Jobicy": 4,
    "Lever": 11,
    "SmartRecruiters": 35,
    "Trakstar Hire": 3,
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1334,
-   "keyword": 331,
-   "category": 234,
+   "title": 1346,
+   "keyword": 332,
+   "category": 235,
    "spelling": 12,
    "skills": 16,
    "none": 4
@@ -377,89 +377,89 @@
    ]
   },
   "noRoleFound": {
-   "count": 298,
+   "count": 299,
    "percent": 15
   },
   "noLocationFound": {
-   "count": 143,
-   "percent": 7,
+   "count": 152,
+   "percent": 8,
    "examples": [
     {
-     "title": "Assistant Inspector",
-     "company": "Anti-Corruption Commission(ACC)",
+     "title": "Assistant Director",
+     "company": "Bangladesh Competition Commission(CCB)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Stenographer-Cum-Computer Operator",
-     "company": "Anti-Corruption Commission(ACC)",
+     "title": "Assistant Director (Research)",
+     "company": "Bangladesh Competition Commission(CCB)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Accountant",
-     "company": "Anti-Corruption Commission(ACC)",
+     "title": "Upper Division Assistant",
+     "company": "Department of Public Health Engineering (DPHE)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Cashier",
-     "company": "Anti-Corruption Commission(ACC)",
+     "title": "Head Assistant",
+     "company": "Tax Zone-8 (TAX8)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Data Entry/Control Operator",
-     "company": "Anti-Corruption Commission(ACC)",
+     "title": "Upper Division Assistant",
+     "company": "Tax Zone-8 (TAX8)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Office Assistant Cum-Computer Typist",
+     "company": "Tax Zone-8 (TAX8)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Driver",
+     "company": "Tax Zone-8 (TAX8)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Office Support Staff",
+     "company": "Tax Zone-8 (TAX8)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
      "title": "Stenotypist-Cum-Computer Operator",
+     "company": "Tax Zone-8 (TAX8)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Assistant Inspector",
      "company": "Anti-Corruption Commission(ACC)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Religion Counselling Officer",
-     "company": "Bangladesh Army ,Controller of Civilian Personnel(BACCP)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Telephone Engineer",
-     "company": "Prime Minister's Office(NDR)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Field Officer",
-     "company": "Prime Minister's Office(NDR)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Stenographer-cum-Computer Operator",
-     "company": "Prime Minister's Office(NDR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 453,
-   "percent": 23
+   "count": 460,
+   "percent": 24
   },
   "noSkillFound": {
-   "count": 397,
+   "count": 407,
    "percent": 21
   },
   "noDeadline": {
-   "count": 78,
+   "count": 79,
    "percent": 4
   },
   "noSalary": {
-   "count": 1857,
+   "count": 1869,
    "percent": 96
   },
   "topUnclassifiedTitles": [
