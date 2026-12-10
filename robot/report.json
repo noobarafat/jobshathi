@@ -1,28 +1,28 @@
 {
  "run": {
-  "startedAt": "2026-12-10T04:43:43+06:00",
-  "finishedAt": "2026-12-10T04:46:50+06:00",
-  "newPostsCollected": 75,
-  "postsInFile": 1862,
-  "fileBytes": 1365779
+  "startedAt": "2026-12-10T17:31:12+06:00",
+  "finishedAt": "2026-12-10T17:34:47+06:00",
+  "newPostsCollected": 86,
+  "postsInFile": 1885,
+  "fileBytes": 1379618
  },
  "size": {
-  "fileBytes": 1365779,
-  "downloadBytes": 213978,
+  "fileBytes": 1379618,
+  "downloadBytes": 215646,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 35,
-  "alljobs": 34,
+  "nextjobz": 37,
+  "alljobs": 46,
   "remote": 3,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
   "sr-niftycoders": 0,
   "sr-portonics": 0,
-  "sr-optimizely": 2,
-  "lever-fieldnation": 1,
+  "sr-optimizely": 0,
+  "lever-fieldnation": 0,
   "ft-shikho": 0,
   "ft-technext": 0,
   "ft-6sense": 0,
@@ -32,9 +32,9 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 350,
-  "NextJobz": 1428,
-  "Jobicy": 4,
+  "Alljobs (Teletalk)": 362,
+  "NextJobz": 1438,
+  "Jobicy": 5,
   "SmartRecruiters": 37,
   "Lever": 12,
   "Remote OK": 4,
@@ -43,8 +43,8 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 94,
-  "too_old": 1,
+  "expired": 0,
+  "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
   "merged": 63,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 35
+   "collected": 37
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 34
+   "collected": 46
   },
   {
    "id": "remote",
@@ -125,7 +125,7 @@
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
    "listed": 11,
-   "collected": 2
+   "collected": 0
   },
   {
    "id": "lever-fieldnation",
@@ -133,7 +133,7 @@
    "enabled": true,
    "how": "public postings API",
    "listed": 12,
-   "collected": 1
+   "collected": 0
   },
   {
    "id": "ft-shikho",
@@ -223,22 +223,22 @@
   }
  ],
  "keywords": {
-  "postsRead": 38,
-  "postsWithSkills": 36,
+  "postsRead": 37,
+  "postsWithSkills": 35,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 239,
+  "withoutPlace": 250,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 239
+  "stillWithoutPlace": 250
  },
  "slim": {
-  "websiteLeftOut": 38,
+  "websiteLeftOut": 50,
   "educationShortened": 5,
   "educationLeftLong": 4,
   "keptLongToKeepMatching": 4,
-  "skillsMovedToKeywords": 0
+  "skillsMovedToKeywords": 1
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -312,13 +312,12 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 38,
-  "alljobs.teletalk.com.bd": 37,
+  "nextjobz.com.bd": 40,
+  "alljobs.teletalk.com.bd": 49,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
   "careers.smartrecruiters.com": 13,
-  "jobs.smartrecruiters.com": 2,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -330,12 +329,12 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1862,
-  "engineReadMs": 1089,
+  "postsRead": 1885,
+  "engineReadMs": 896,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 350,
-   "NextJobz": 1428,
-   "Jobicy": 4,
+   "Alljobs (Teletalk)": 362,
+   "NextJobz": 1438,
+   "Jobicy": 5,
    "SmartRecruiters": 37,
    "Lever": 12,
    "Remote OK": 4,
@@ -344,9 +343,9 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1286,
+   "title": 1307,
+   "category": 233,
    "keyword": 313,
-   "category": 231,
    "none": 5,
    "spelling": 12,
    "skills": 15
@@ -383,12 +382,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 292,
+   "count": 294,
    "percent": 16
   },
   "noLocationFound": {
-   "count": 152,
-   "percent": 8,
+   "count": 163,
+   "percent": 9,
    "examples": [
     {
      "title": "Assistant Director",
@@ -445,27 +444,27 @@
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Assistant Inspector",
-     "company": "Anti-Corruption Commission(ACC)",
+     "title": "Stenographer-cum-Computer Operator",
+     "company": "Health Engineering Department (HED)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 447,
+   "count": 460,
    "percent": 24
   },
   "noSkillFound": {
-   "count": 402,
+   "count": 415,
    "percent": 22
   },
   "noDeadline": {
-   "count": 82,
+   "count": 83,
    "percent": 4
   },
   "noSalary": {
-   "count": 1785,
+   "count": 1808,
    "percent": 96
   },
   "topUnclassifiedTitles": [
