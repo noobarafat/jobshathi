@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-13T05:20:05+06:00",
-  "finishedAt": "2026-12-13T05:22:45+06:00",
-  "newPostsCollected": 61,
-  "postsInFile": 1667,
-  "fileBytes": 1226586
+  "startedAt": "2026-12-13T16:13:50+06:00",
+  "finishedAt": "2026-12-13T16:16:50+06:00",
+  "newPostsCollected": 69,
+  "postsInFile": 1675,
+  "fileBytes": 1231313
  },
  "size": {
-  "fileBytes": 1226586,
-  "downloadBytes": 193407,
+  "fileBytes": 1231313,
+  "downloadBytes": 194040,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 25,
-  "alljobs": 34,
+  "nextjobz": 28,
+  "alljobs": 39,
   "remote": 2,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,10 +32,10 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 300,
-  "NextJobz": 1281,
+  "Alljobs (Teletalk)": 305,
+  "NextJobz": 1286,
   "Jobicy": 5,
-  "SmartRecruiters": 37,
+  "SmartRecruiters": 35,
   "Lever": 12,
   "Remote OK": 5,
   "Himalayas": 2,
@@ -43,13 +43,13 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 62,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
   "merged": 59,
   "no_title": 0,
-  "closed_on_company_board": 0,
+  "closed_on_company_board": 2,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 25
+   "collected": 28
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 34
+   "collected": 39
   },
   {
    "id": "remote",
@@ -124,7 +124,7 @@
    "type": "smartrecruiters",
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
-   "listed": 11,
+   "listed": 9,
    "collected": 0
   },
   {
@@ -223,18 +223,18 @@
   }
  ],
  "keywords": {
-  "postsRead": 25,
+  "postsRead": 28,
   "postsWithSkills": 24,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 206,
+  "withoutPlace": 207,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 206
+  "stillWithoutPlace": 207
  },
  "slim": {
-  "websiteLeftOut": 29,
+  "websiteLeftOut": 37,
   "educationShortened": 4,
   "educationLeftLong": 3,
   "keptLongToKeepMatching": 3,
@@ -312,12 +312,12 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 28,
-  "alljobs.teletalk.com.bd": 37,
+  "nextjobz.com.bd": 31,
+  "alljobs.teletalk.com.bd": 42,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
-  "careers.smartrecruiters.com": 13,
+  "careers.smartrecruiters.com": 12,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -329,13 +329,13 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1667,
-  "engineReadMs": 764,
+  "postsRead": 1675,
+  "engineReadMs": 770,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 300,
-   "NextJobz": 1281,
+   "Alljobs (Teletalk)": 305,
+   "NextJobz": 1286,
    "Jobicy": 5,
-   "SmartRecruiters": 37,
+   "SmartRecruiters": 35,
    "Lever": 12,
    "Remote OK": 5,
    "Himalayas": 2,
@@ -343,11 +343,11 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1143,
-   "keyword": 275,
+   "title": 1150,
+   "spelling": 12,
    "category": 219,
+   "keyword": 275,
    "none": 5,
-   "spelling": 11,
    "skills": 14
   },
   "noFieldFound": {
@@ -383,10 +383,10 @@
   },
   "noRoleFound": {
    "count": 276,
-   "percent": 17
+   "percent": 16
   },
   "noLocationFound": {
-   "count": 119,
+   "count": 120,
    "percent": 7,
    "examples": [
     {
@@ -404,6 +404,12 @@
     {
      "title": "Upper Division Assistant",
      "company": "Department of Public Health Engineering (DPHE)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Surveyor",
+     "company": "Ministry Of Land( MINLANDIR)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
@@ -442,29 +448,23 @@
      "company": "Tax Zone-8 (TAX8)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Stenographer-cum-Computer Operator",
-     "company": "Health Engineering Department (HED)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 389,
-   "percent": 23
+   "count": 397,
+   "percent": 24
   },
   "noSkillFound": {
-   "count": 349,
+   "count": 354,
    "percent": 21
   },
   "noDeadline": {
-   "count": 84,
+   "count": 82,
    "percent": 5
   },
   "noSalary": {
-   "count": 1594,
+   "count": 1601,
    "percent": 96
   },
   "topUnclassifiedTitles": [
