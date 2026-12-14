@@ -1,25 +1,25 @@
 {
  "run": {
-  "startedAt": "2026-12-14T05:04:03+06:00",
-  "finishedAt": "2026-12-14T05:06:55+06:00",
-  "newPostsCollected": 68,
-  "postsInFile": 1665,
-  "fileBytes": 1225163
+  "startedAt": "2026-12-14T16:57:48+06:00",
+  "finishedAt": "2026-12-14T17:02:50+06:00",
+  "newPostsCollected": 129,
+  "postsInFile": 1734,
+  "fileBytes": 1261280
  },
  "size": {
-  "fileBytes": 1225163,
-  "downloadBytes": 193347,
+  "fileBytes": 1261280,
+  "downloadBytes": 195991,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 32,
-  "alljobs": 34,
+  "nextjobz": 26,
+  "alljobs": 100,
   "remote": 2,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
-  "sr-niftycoders": 0,
+  "sr-niftycoders": 1,
   "sr-portonics": 0,
   "sr-optimizely": 0,
   "lever-fieldnation": 0,
@@ -32,24 +32,24 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 299,
-  "NextJobz": 1282,
+  "Alljobs (Teletalk)": 365,
+  "NextJobz": 1285,
+  "SmartRecruiters": 36,
   "Jobicy": 5,
-  "SmartRecruiters": 35,
-  "Lever": 12,
+  "Lever": 11,
   "Remote OK": 5,
   "Himalayas": 2,
   "Trakstar Hire": 3,
   "Freshteam": 22
  },
  "removed": {
-  "expired": 19,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
   "merged": 59,
   "no_title": 0,
-  "closed_on_company_board": 0,
+  "closed_on_company_board": 1,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 32
+   "collected": 26
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 34
+   "collected": 100
   },
   {
    "id": "remote",
@@ -108,8 +108,8 @@
    "type": "smartrecruiters",
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
-   "listed": 1,
-   "collected": 0
+   "listed": 2,
+   "collected": 1
   },
   {
    "id": "sr-portonics",
@@ -132,7 +132,7 @@
    "type": "lever",
    "enabled": true,
    "how": "public postings API",
-   "listed": 12,
+   "listed": 11,
    "collected": 0
   },
   {
@@ -223,18 +223,18 @@
   }
  ],
  "keywords": {
-  "postsRead": 32,
-  "postsWithSkills": 29,
+  "postsRead": 27,
+  "postsWithSkills": 26,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 207,
+  "withoutPlace": 259,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 207
+  "stillWithoutPlace": 259
  },
  "slim": {
-  "websiteLeftOut": 33,
+  "websiteLeftOut": 96,
   "educationShortened": 4,
   "educationLeftLong": 3,
   "keptLongToKeepMatching": 3,
@@ -312,12 +312,13 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 35,
-  "alljobs.teletalk.com.bd": 37,
+  "nextjobz.com.bd": 29,
+  "alljobs.teletalk.com.bd": 103,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
   "careers.smartrecruiters.com": 12,
+  "jobs.smartrecruiters.com": 1,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -329,24 +330,24 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1665,
-  "engineReadMs": 1455,
+  "postsRead": 1734,
+  "engineReadMs": 1585,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 299,
-   "NextJobz": 1282,
+   "Alljobs (Teletalk)": 365,
+   "NextJobz": 1285,
+   "SmartRecruiters": 36,
    "Jobicy": 5,
-   "SmartRecruiters": 35,
-   "Lever": 12,
+   "Lever": 11,
    "Remote OK": 5,
    "Himalayas": 2,
    "Trakstar Hire": 3,
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1141,
+   "title": 1189,
+   "category": 238,
+   "keyword": 276,
    "spelling": 12,
-   "category": 219,
-   "keyword": 274,
    "none": 5,
    "skills": 14
   },
@@ -382,90 +383,90 @@
    ]
   },
   "noRoleFound": {
-   "count": 276,
+   "count": 295,
    "percent": 17
   },
   "noLocationFound": {
-   "count": 120,
-   "percent": 7,
+   "count": 172,
+   "percent": 10,
    "examples": [
     {
-     "title": "Assistant Director",
-     "company": "Bangladesh Competition Commission(CCB)",
+     "title": "Assistant Teacher (Business Studies)",
+     "company": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Assistant Director (Research)",
-     "company": "Bangladesh Competition Commission(CCB)",
+     "title": "Assistant Teacher (Mathematics)",
+     "company": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Assistant Teacher (English)",
+     "company": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Assistant Teacher (Bangla)",
+     "company": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Accountant",
+     "company": "Local Government Engineering Department (LGED)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
      "title": "Upper Division Assistant",
-     "company": "Department of Public Health Engineering (DPHE)",
+     "company": "Local Government Engineering Department (LGED)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
      "title": "Surveyor",
-     "company": "Ministry Of Land( MINLANDIR)",
+     "company": "Local Government Engineering Department (LGED)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Head Assistant",
-     "company": "Tax Zone-8 (TAX8)",
+     "title": "Security Officer",
+     "company": "Eastern Refinery Limited(ERLB)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Upper Division Assistant",
-     "company": "Tax Zone-8 (TAX8)",
+     "title": "Officer (Construction)",
+     "company": "Eastern Refinery Limited(ERLB)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Office Assistant Cum-Computer Typist",
-     "company": "Tax Zone-8 (TAX8)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Driver",
-     "company": "Tax Zone-8 (TAX8)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Office Support Staff",
-     "company": "Tax Zone-8 (TAX8)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Stenotypist-Cum-Computer Operator",
-     "company": "Tax Zone-8 (TAX8)",
+     "title": "Officer (Project)",
+     "company": "Eastern Refinery Limited(ERLB)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 394,
-   "percent": 24
+   "count": 450,
+   "percent": 26
   },
   "noSkillFound": {
-   "count": 348,
-   "percent": 21
+   "count": 411,
+   "percent": 24
   },
   "noDeadline": {
    "count": 82,
    "percent": 5
   },
   "noSalary": {
-   "count": 1588,
-   "percent": 95
+   "count": 1657,
+   "percent": 96
   },
   "topUnclassifiedTitles": [
    {
