@@ -1,25 +1,25 @@
 {
  "run": {
-  "startedAt": "2026-12-14T16:57:48+06:00",
-  "finishedAt": "2026-12-14T17:02:50+06:00",
-  "newPostsCollected": 129,
-  "postsInFile": 1734,
-  "fileBytes": 1261280
+  "startedAt": "2026-12-15T09:59:49+06:00",
+  "finishedAt": "2026-12-15T10:03:21+06:00",
+  "newPostsCollected": 88,
+  "postsInFile": 1720,
+  "fileBytes": 1246388
  },
  "size": {
-  "fileBytes": 1261280,
-  "downloadBytes": 195991,
+  "fileBytes": 1246388,
+  "downloadBytes": 192907,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 26,
-  "alljobs": 100,
+  "nextjobz": 31,
+  "alljobs": 55,
   "remote": 2,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
-  "sr-niftycoders": 1,
+  "sr-niftycoders": 0,
   "sr-portonics": 0,
   "sr-optimizely": 0,
   "lever-fieldnation": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 365,
-  "NextJobz": 1285,
+  "Alljobs (Teletalk)": 378,
+  "NextJobz": 1258,
   "SmartRecruiters": 36,
   "Jobicy": 5,
   "Lever": 11,
@@ -43,13 +43,13 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 45,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 59,
+  "merged": 57,
   "no_title": 0,
-  "closed_on_company_board": 1,
+  "closed_on_company_board": 0,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 26
+   "collected": 31
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 100
+   "collected": 55
   },
   {
    "id": "remote",
@@ -109,7 +109,7 @@
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
    "listed": 2,
-   "collected": 1
+   "collected": 0
   },
   {
    "id": "sr-portonics",
@@ -223,21 +223,21 @@
   }
  ],
  "keywords": {
-  "postsRead": 27,
-  "postsWithSkills": 26,
+  "postsRead": 31,
+  "postsWithSkills": 29,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 259,
+  "withoutPlace": 280,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 259
+  "stillWithoutPlace": 280
  },
  "slim": {
-  "websiteLeftOut": 96,
-  "educationShortened": 4,
-  "educationLeftLong": 3,
-  "keptLongToKeepMatching": 3,
+  "websiteLeftOut": 56,
+  "educationShortened": 5,
+  "educationLeftLong": 4,
+  "keptLongToKeepMatching": 4,
   "skillsMovedToKeywords": 0
  },
  "repaired": {
@@ -312,13 +312,12 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 29,
-  "alljobs.teletalk.com.bd": 103,
+  "nextjobz.com.bd": 33,
+  "alljobs.teletalk.com.bd": 58,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
   "careers.smartrecruiters.com": 12,
-  "jobs.smartrecruiters.com": 1,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -330,11 +329,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1734,
-  "engineReadMs": 1585,
+  "postsRead": 1720,
+  "engineReadMs": 867,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 365,
-   "NextJobz": 1285,
+   "Alljobs (Teletalk)": 378,
+   "NextJobz": 1258,
    "SmartRecruiters": 36,
    "Jobicy": 5,
    "Lever": 11,
@@ -344,9 +343,9 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1189,
-   "category": 238,
-   "keyword": 276,
+   "title": 1173,
+   "category": 243,
+   "keyword": 273,
    "spelling": 12,
    "none": 5,
    "skills": 14
@@ -383,12 +382,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 295,
+   "count": 300,
    "percent": 17
   },
   "noLocationFound": {
-   "count": 172,
-   "percent": 10,
+   "count": 193,
+   "percent": 11,
    "examples": [
     {
      "title": "Assistant Teacher (Business Studies)",
@@ -453,11 +452,11 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 450,
-   "percent": 26
+   "count": 456,
+   "percent": 27
   },
   "noSkillFound": {
-   "count": 411,
+   "count": 420,
    "percent": 24
   },
   "noDeadline": {
@@ -465,7 +464,7 @@
    "percent": 5
   },
   "noSalary": {
-   "count": 1657,
+   "count": 1643,
    "percent": 96
   },
   "topUnclassifiedTitles": [
