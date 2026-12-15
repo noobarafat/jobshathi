@@ -1,21 +1,21 @@
 {
  "run": {
-  "startedAt": "2026-12-15T09:59:49+06:00",
-  "finishedAt": "2026-12-15T10:03:21+06:00",
-  "newPostsCollected": 88,
-  "postsInFile": 1720,
-  "fileBytes": 1246388
+  "startedAt": "2026-12-15T22:59:23+06:00",
+  "finishedAt": "2026-12-15T23:03:08+06:00",
+  "newPostsCollected": 94,
+  "postsInFile": 1756,
+  "fileBytes": 1268345
  },
  "size": {
-  "fileBytes": 1246388,
-  "downloadBytes": 192907,
+  "fileBytes": 1268345,
+  "downloadBytes": 195392,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 31,
-  "alljobs": 55,
-  "remote": 2,
+  "nextjobz": 37,
+  "alljobs": 56,
+  "remote": 1,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
@@ -32,9 +32,9 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 378,
-  "NextJobz": 1258,
-  "SmartRecruiters": 36,
+  "Alljobs (Teletalk)": 400,
+  "NextJobz": 1274,
+  "SmartRecruiters": 34,
   "Jobicy": 5,
   "Lever": 11,
   "Remote OK": 5,
@@ -43,13 +43,13 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 45,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 57,
+  "merged": 56,
   "no_title": 0,
-  "closed_on_company_board": 0,
+  "closed_on_company_board": 2,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,19 +60,19 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 31
+   "collected": 37
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 55
+   "collected": 56
   },
   {
    "id": "remote",
    "type": "remote_boards",
    "enabled": true,
-   "collected": 2
+   "collected": 1
   },
   {
    "id": "companies",
@@ -116,7 +116,7 @@
    "type": "smartrecruiters",
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
-   "listed": 2,
+   "listed": 0,
    "collected": 0
   },
   {
@@ -223,18 +223,18 @@
   }
  ],
  "keywords": {
-  "postsRead": 31,
-  "postsWithSkills": 29,
+  "postsRead": 37,
+  "postsWithSkills": 33,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 280,
+  "withoutPlace": 300,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 280
+  "stillWithoutPlace": 300
  },
  "slim": {
-  "websiteLeftOut": 56,
+  "websiteLeftOut": 61,
   "educationShortened": 5,
   "educationLeftLong": 4,
   "keptLongToKeepMatching": 4,
@@ -312,12 +312,12 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 33,
-  "alljobs.teletalk.com.bd": 58,
+  "nextjobz.com.bd": 39,
+  "alljobs.teletalk.com.bd": 59,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
-  "careers.smartrecruiters.com": 12,
+  "careers.smartrecruiters.com": 11,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -329,12 +329,12 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1720,
-  "engineReadMs": 867,
+  "postsRead": 1756,
+  "engineReadMs": 1490,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 378,
-   "NextJobz": 1258,
-   "SmartRecruiters": 36,
+   "Alljobs (Teletalk)": 400,
+   "NextJobz": 1274,
+   "SmartRecruiters": 34,
    "Jobicy": 5,
    "Lever": 11,
    "Remote OK": 5,
@@ -343,8 +343,8 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1173,
-   "category": 243,
+   "title": 1202,
+   "category": 250,
    "keyword": 273,
    "spelling": 12,
    "none": 5,
@@ -382,12 +382,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 300,
+   "count": 307,
    "percent": 17
   },
   "noLocationFound": {
-   "count": 193,
-   "percent": 11,
+   "count": 214,
+   "percent": 12,
    "examples": [
     {
      "title": "Assistant Teacher (Business Studies)",
@@ -414,57 +414,57 @@
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Accountant",
-     "company": "Local Government Engineering Department (LGED)",
+     "title": "Statistical Assistant",
+     "company": "Bangladesh Bureau of Statistics(BBS)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Upper Division Assistant",
-     "company": "Local Government Engineering Department (LGED)",
+     "title": "Editing and Coding Assistant",
+     "company": "Bangladesh Bureau of Statistics(BBS)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Surveyor",
-     "company": "Local Government Engineering Department (LGED)",
+     "title": "Steno-Typist Cum-Computer Operator",
+     "company": "Bangladesh Bureau of Statistics(BBS)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Security Officer",
-     "company": "Eastern Refinery Limited(ERLB)",
+     "title": "Junior Draftsman",
+     "company": "Bangladesh Bureau of Statistics(BBS)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Officer (Construction)",
-     "company": "Eastern Refinery Limited(ERLB)",
+     "title": "Computer Typist",
+     "company": "Bangladesh Bureau of Statistics(BBS)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Officer (Project)",
-     "company": "Eastern Refinery Limited(ERLB)",
+     "title": "Machineman-cum-Cleaner",
+     "company": "Bangladesh Bureau of Statistics(BBS)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 456,
+   "count": 478,
    "percent": 27
   },
   "noSkillFound": {
-   "count": 420,
-   "percent": 24
+   "count": 442,
+   "percent": 25
   },
   "noDeadline": {
-   "count": 82,
+   "count": 80,
    "percent": 5
   },
   "noSalary": {
-   "count": 1643,
+   "count": 1677,
    "percent": 96
   },
   "topUnclassifiedTitles": [
