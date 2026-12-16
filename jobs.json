@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T09:07:31+06:00",
- "count": 1670,
+ "updatedAt": "2026-12-16T16:17:11+06:00",
+ "count": 1671,
  "jobs": [
   {
    "id": "alljobs:GJOB15737",
@@ -26177,6 +26177,24 @@
    "vacancies": 5,
    "source": "NextJobz",
    "url": "https://nextjobz.com.bd/jobs/sales-business-development-specialist-dhaka-IJOB202681967",
+   "logo": "https://nextjobz.com.bd/api/Document/DownloadFile?id=Q9IO17u2xX"
+  },
+  {
+   "id": "nextjobz:IJOB202681966",
+   "title": "International Business Development Intern",
+   "company": "Riseup Labs",
+   "cat": "Marketing / Sales",
+   "loc": "Dhaka",
+   "type": "Internship",
+   "salary": "Tk. 8000",
+   "exp": "1 years",
+   "edu": "Bachelor’s degree in Business Administration (BBA), preferably with",
+   "req": "Business Development, Communication, MS Office, Problem Solving, Recruitment, English proficiency, Outreach, LinkedIn",
+   "postedAt": "2026-11-10",
+   "deadline": "2026-12-30",
+   "vacancies": 10,
+   "source": "NextJobz",
+   "url": "https://nextjobz.com.bd/jobs/international-business-development-intern-dhaka-IJOB202681966",
    "logo": "https://nextjobz.com.bd/api/Document/DownloadFile?id=Q9IO17u2xX"
   },
   {
