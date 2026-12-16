@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-15T22:59:23+06:00",
-  "finishedAt": "2026-12-15T23:03:08+06:00",
-  "newPostsCollected": 94,
-  "postsInFile": 1756,
-  "fileBytes": 1268345
+  "startedAt": "2026-12-16T09:07:31+06:00",
+  "finishedAt": "2026-12-16T09:09:53+06:00",
+  "newPostsCollected": 54,
+  "postsInFile": 1670,
+  "fileBytes": 1205583
  },
  "size": {
-  "fileBytes": 1268345,
-  "downloadBytes": 195392,
+  "fileBytes": 1205583,
+  "downloadBytes": 185544,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 37,
-  "alljobs": 56,
+  "nextjobz": 19,
+  "alljobs": 34,
   "remote": 1,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 400,
-  "NextJobz": 1274,
+  "Alljobs (Teletalk)": 385,
+  "NextJobz": 1203,
   "SmartRecruiters": 34,
   "Jobicy": 5,
   "Lever": 11,
@@ -43,13 +43,13 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 87,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 56,
+  "merged": 53,
   "no_title": 0,
-  "closed_on_company_board": 2,
+  "closed_on_company_board": 0,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 37
+   "collected": 19
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 56
+   "collected": 34
   },
   {
    "id": "remote",
@@ -223,8 +223,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 37,
-  "postsWithSkills": 33,
+  "postsRead": 19,
+  "postsWithSkills": 18,
   "ran": true
  },
  "governmentPlaces": {
@@ -234,8 +234,8 @@
   "stillWithoutPlace": 300
  },
  "slim": {
-  "websiteLeftOut": 61,
-  "educationShortened": 5,
+  "websiteLeftOut": 25,
+  "educationShortened": 4,
   "educationLeftLong": 4,
   "keptLongToKeepMatching": 4,
   "skillsMovedToKeywords": 0
@@ -312,8 +312,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 39,
-  "alljobs.teletalk.com.bd": 59,
+  "nextjobz.com.bd": 21,
+  "alljobs.teletalk.com.bd": 37,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -329,11 +329,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1756,
-  "engineReadMs": 1490,
+  "postsRead": 1670,
+  "engineReadMs": 1003,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 400,
-   "NextJobz": 1274,
+   "Alljobs (Teletalk)": 385,
+   "NextJobz": 1203,
    "SmartRecruiters": 34,
    "Jobicy": 5,
    "Lever": 11,
@@ -343,10 +343,10 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1202,
-   "category": 250,
-   "keyword": 273,
-   "spelling": 12,
+   "title": 1131,
+   "category": 241,
+   "keyword": 269,
+   "spelling": 10,
    "none": 5,
    "skills": 14
   },
@@ -382,12 +382,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 307,
-   "percent": 17
+   "count": 298,
+   "percent": 18
   },
   "noLocationFound": {
    "count": 214,
-   "percent": 12,
+   "percent": 13,
    "examples": [
     {
      "title": "Assistant Teacher (Business Studies)",
@@ -452,11 +452,11 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 478,
+   "count": 457,
    "percent": 27
   },
   "noSkillFound": {
-   "count": 442,
+   "count": 425,
    "percent": 25
   },
   "noDeadline": {
@@ -464,7 +464,7 @@
    "percent": 5
   },
   "noSalary": {
-   "count": 1677,
+   "count": 1597,
    "percent": 96
   },
   "topUnclassifiedTitles": [
