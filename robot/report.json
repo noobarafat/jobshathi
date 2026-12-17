@@ -1,19 +1,19 @@
 {
  "run": {
-  "startedAt": "2026-12-17T00:19:05+06:00",
-  "finishedAt": "2026-12-17T00:21:42+06:00",
-  "newPostsCollected": 52,
-  "postsInFile": 1631,
-  "fileBytes": 1174391
+  "startedAt": "2026-12-17T09:28:45+06:00",
+  "finishedAt": "2026-12-17T09:31:10+06:00",
+  "newPostsCollected": 53,
+  "postsInFile": 1632,
+  "fileBytes": 1175286
  },
  "size": {
-  "fileBytes": 1174391,
-  "downloadBytes": 180337,
+  "fileBytes": 1175286,
+  "downloadBytes": 180476,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 18,
+  "nextjobz": 19,
   "alljobs": 34,
   "remote": 0,
   "sr-polygon": 0,
@@ -33,7 +33,7 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 385,
-  "NextJobz": 1164,
+  "NextJobz": 1165,
   "SmartRecruiters": 34,
   "Jobicy": 5,
   "Lever": 11,
@@ -43,7 +43,7 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 40,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
@@ -60,7 +60,7 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 18
+   "collected": 19
   },
   {
    "id": "alljobs",
@@ -223,8 +223,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 18,
-  "postsWithSkills": 17,
+  "postsRead": 19,
+  "postsWithSkills": 18,
   "ran": true
  },
  "governmentPlaces": {
@@ -234,7 +234,7 @@
   "stillWithoutPlace": 300
  },
  "slim": {
-  "websiteLeftOut": 25,
+  "websiteLeftOut": 26,
   "educationShortened": 3,
   "educationLeftLong": 4,
   "keptLongToKeepMatching": 4,
@@ -312,7 +312,7 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 20,
+  "nextjobz.com.bd": 21,
   "alljobs.teletalk.com.bd": 37,
   "jobicy.com": 1,
   "remoteok.com": 1,
@@ -329,11 +329,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1631,
-  "engineReadMs": 1149,
+  "postsRead": 1632,
+  "engineReadMs": 1452,
   "postsPerSource": {
    "Alljobs (Teletalk)": 385,
-   "NextJobz": 1164,
+   "NextJobz": 1165,
    "SmartRecruiters": 34,
    "Jobicy": 5,
    "Lever": 11,
@@ -345,7 +345,7 @@
   "classifiedHow": {
    "title": 1107,
    "category": 236,
-   "keyword": 260,
+   "keyword": 261,
    "none": 5,
    "spelling": 9,
    "skills": 14
@@ -464,7 +464,7 @@
    "percent": 5
   },
   "noSalary": {
-   "count": 1561,
+   "count": 1562,
    "percent": 96
   },
   "topUnclassifiedTitles": [
