@@ -1,8 +1,8 @@
 {
  "run": {
-  "startedAt": "2026-12-18T08:39:52+06:00",
-  "finishedAt": "2026-12-18T08:42:50+06:00",
-  "newPostsCollected": 72,
+  "startedAt": "2026-12-18T20:19:48+06:00",
+  "finishedAt": "2026-12-18T20:22:46+06:00",
+  "newPostsCollected": 70,
   "postsInFile": 1706,
   "fileBytes": 1215129
  },
@@ -13,7 +13,7 @@
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 38,
+  "nextjobz": 36,
   "alljobs": 34,
   "remote": 0,
   "sr-polygon": 0,
@@ -43,7 +43,7 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 86,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
@@ -60,7 +60,7 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 38
+   "collected": 36
   },
   {
    "id": "alljobs",
@@ -223,22 +223,22 @@
   }
  ],
  "keywords": {
-  "postsRead": 38,
-  "postsWithSkills": 23,
+  "postsRead": 36,
+  "postsWithSkills": 21,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 325,
+  "withoutPlace": 324,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 325
+  "stillWithoutPlace": 324
  },
  "slim": {
-  "websiteLeftOut": 25,
+  "websiteLeftOut": 24,
   "educationShortened": 23,
   "educationLeftLong": 4,
   "keptLongToKeepMatching": 4,
-  "skillsMovedToKeywords": 1
+  "skillsMovedToKeywords": 0
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -267,7 +267,7 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 40,
+  "nextjobz.com.bd": 38,
   "alljobs.teletalk.com.bd": 37,
   "jobicy.com": 1,
   "remoteok.com": 1,
@@ -285,7 +285,7 @@
  "requestsFailed": [],
  "matching": {
   "postsRead": 1706,
-  "engineReadMs": 1007,
+  "engineReadMs": 1475,
   "postsPerSource": {
    "Alljobs (Teletalk)": 408,
    "NextJobz": 1216,
