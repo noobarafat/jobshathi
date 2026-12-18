@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-17T20:34:21+06:00",
-  "finishedAt": "2026-12-17T20:42:38+06:00",
-  "newPostsCollected": 230,
-  "postsInFile": 1790,
-  "fileBytes": 1278674
+  "startedAt": "2026-12-18T08:39:52+06:00",
+  "finishedAt": "2026-12-18T08:42:50+06:00",
+  "newPostsCollected": 72,
+  "postsInFile": 1706,
+  "fileBytes": 1215129
  },
  "size": {
-  "fileBytes": 1278674,
-  "downloadBytes": 192783,
+  "fileBytes": 1215129,
+  "downloadBytes": 182828,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 162,
-  "alljobs": 68,
+  "nextjobz": 38,
+  "alljobs": 34,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 419,
-  "NextJobz": 1289,
+  "Alljobs (Teletalk)": 408,
+  "NextJobz": 1216,
   "SmartRecruiters": 34,
   "Jobicy": 5,
   "Lever": 11,
@@ -43,11 +43,11 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 86,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 72,
+  "merged": 70,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 162
+   "collected": 38
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 68
+   "collected": 34
   },
   {
    "id": "remote",
@@ -223,8 +223,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 162,
-  "postsWithSkills": 86,
+  "postsRead": 38,
+  "postsWithSkills": 23,
   "ran": true
  },
  "governmentPlaces": {
@@ -234,11 +234,11 @@
   "stillWithoutPlace": 325
  },
  "slim": {
-  "websiteLeftOut": 85,
-  "educationShortened": 90,
+  "websiteLeftOut": 25,
+  "educationShortened": 23,
   "educationLeftLong": 4,
   "keptLongToKeepMatching": 4,
-  "skillsMovedToKeywords": 22
+  "skillsMovedToKeywords": 1
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -247,51 +247,6 @@
   "enabled": false
  },
  "flagged": [
-  {
-   "id": "nextjobz:IJOB202683544",
-   "title": "একাউন্টস অফিসার",
-   "company": "Shapla Gram Unnayan Sangstha",
-   "source": "NextJobz",
-   "url": "https://nextjobz.com.bd/jobs/একাউন্টস-অফিসার-IJOB202683544",
-   "why": "asks candidates for money (rule)",
-   "since": "2026-11-17"
-  },
-  {
-   "id": "nextjobz:IJOB202683543",
-   "title": "ব্রাঞ্চ ম্যানেজার",
-   "company": "Shapla Gram Unnayan Sangstha",
-   "source": "NextJobz",
-   "url": "https://nextjobz.com.bd/jobs/ব্রাঞ্চ-ম্যানেজার-IJOB202683543",
-   "why": "asks candidates for money (rule)",
-   "since": "2026-11-17"
-  },
-  {
-   "id": "nextjobz:IJOB202683542",
-   "title": "ফিল্ড ম্যানেজার",
-   "company": "Shapla Gram Unnayan Sangstha",
-   "source": "NextJobz",
-   "url": "https://nextjobz.com.bd/jobs/ফিল্ড-ম্যানেজার-IJOB202683542",
-   "why": "asks candidates for money (rule)",
-   "since": "2026-11-17"
-  },
-  {
-   "id": "nextjobz:IJOB202683198",
-   "title": "Executive - Rent (Property Acquisition)",
-   "company": "Building technology & Ideas Ltd.",
-   "source": "NextJobz",
-   "url": "https://nextjobz.com.bd/jobs/executive-rent-property-acquisition-dhaka-IJOB202683198",
-   "why": "asks candidates for money (rule)",
-   "since": "2026-11-17"
-  },
-  {
-   "id": "nextjobz:IJOB202676729",
-   "title": "Assistant Executive - Accounts & Finance, ABG Sports City",
-   "company": "Anvir Bashundhara Group",
-   "source": "NextJobz",
-   "url": "https://nextjobz.com.bd/jobs/assistant-executive-accounts-finance-abg-sports-city-dhaka-IJOB202676729",
-   "why": "asks candidates for money (rule)",
-   "since": "2026-11-17"
-  },
   {
    "id": "nextjobz:IJOB202686776",
    "title": "Sales (Petroleum Products, CNG, LPG & Industrial Gas - Oxygen)",
@@ -312,8 +267,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 164,
-  "alljobs.teletalk.com.bd": 71,
+  "nextjobz.com.bd": 40,
+  "alljobs.teletalk.com.bd": 37,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -329,11 +284,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1790,
-  "engineReadMs": 1227,
+  "postsRead": 1706,
+  "engineReadMs": 1007,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 419,
-   "NextJobz": 1289,
+   "Alljobs (Teletalk)": 408,
+   "NextJobz": 1216,
    "SmartRecruiters": 34,
    "Jobicy": 5,
    "Lever": 11,
@@ -343,15 +298,15 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1214,
-   "category": 276,
-   "keyword": 269,
-   "spelling": 12,
-   "none": 5,
+   "title": 1157,
+   "category": 267,
+   "keyword": 253,
+   "spelling": 11,
+   "none": 4,
    "skills": 14
   },
   "noFieldFound": {
-   "count": 5,
+   "count": 4,
    "percent": 0,
    "examples": [
     {
@@ -373,21 +328,16 @@
      "title": "Finnish Tech Linguistic Tester",
      "company": "Welo Global",
      "source": "Jobicy"
-    },
-    {
-     "title": "খাদেম",
-     "company": "Islamic Research & Dawah Center",
-     "source": "NextJobz"
     }
    ]
   },
   "noRoleFound": {
-   "count": 333,
+   "count": 321,
    "percent": 19
   },
   "noLocationFound": {
-   "count": 291,
-   "percent": 16,
+   "count": 290,
+   "percent": 17,
    "examples": [
     {
      "title": "Office Support Staff",
@@ -452,19 +402,19 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 577,
-   "percent": 32
+   "count": 565,
+   "percent": 33
   },
   "noSkillFound": {
-   "count": 503,
-   "percent": 28
+   "count": 491,
+   "percent": 29
   },
   "noDeadline": {
    "count": 80,
-   "percent": 4
+   "percent": 5
   },
   "noSalary": {
-   "count": 1627,
+   "count": 1544,
    "percent": 91
   },
   "topUnclassifiedTitles": [
@@ -511,17 +461,6 @@
      "QA & Testing"
     ],
     "suggestion": "add \"finnish tech linguistic tester\" to syn of role \"sqa\" (SQA / Software Tester) in src/taxonomy.js"
-   },
-   {
-    "title": "খাদেম",
-    "count": 1,
-    "sources": [
-     "NextJobz"
-    ],
-    "portalCategory": [
-     "Imam/ Khatib/ Muazzin"
-    ],
-    "suggestion": "no close role; may need a new role in src/taxonomy.js"
    }
   ],
   "note": "suggestion lines are proposals only; src/taxonomy.js is never changed by the robot"
