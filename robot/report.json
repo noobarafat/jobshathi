@@ -1,14 +1,14 @@
 {
  "run": {
-  "startedAt": "2026-12-18T20:19:48+06:00",
-  "finishedAt": "2026-12-18T20:22:46+06:00",
+  "startedAt": "2026-12-19T08:33:36+06:00",
+  "finishedAt": "2026-12-19T08:36:32+06:00",
   "newPostsCollected": 70,
-  "postsInFile": 1706,
-  "fileBytes": 1215129
+  "postsInFile": 1645,
+  "fileBytes": 1167579
  },
  "size": {
-  "fileBytes": 1215129,
-  "downloadBytes": 182828,
+  "fileBytes": 1167579,
+  "downloadBytes": 175755,
   "budgetBytes": 358400,
   "withinBudget": true
  },
@@ -33,7 +33,7 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 408,
-  "NextJobz": 1216,
+  "NextJobz": 1155,
   "SmartRecruiters": 34,
   "Jobicy": 5,
   "Lever": 11,
@@ -43,7 +43,7 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 61,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
@@ -284,11 +284,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1706,
-  "engineReadMs": 1475,
+  "postsRead": 1645,
+  "engineReadMs": 975,
   "postsPerSource": {
    "Alljobs (Teletalk)": 408,
-   "NextJobz": 1216,
+   "NextJobz": 1155,
    "SmartRecruiters": 34,
    "Jobicy": 5,
    "Lever": 11,
@@ -298,9 +298,9 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1157,
-   "category": 267,
-   "keyword": 253,
+   "title": 1114,
+   "category": 261,
+   "keyword": 241,
    "spelling": 11,
    "none": 4,
    "skills": 14
@@ -332,12 +332,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 321,
+   "count": 313,
    "percent": 19
   },
   "noLocationFound": {
-   "count": 290,
-   "percent": 17,
+   "count": 289,
+   "percent": 18,
    "examples": [
     {
      "title": "Office Support Staff",
@@ -402,20 +402,20 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 565,
-   "percent": 33
+   "count": 552,
+   "percent": 34
   },
   "noSkillFound": {
-   "count": 491,
-   "percent": 29
+   "count": 488,
+   "percent": 30
   },
   "noDeadline": {
    "count": 80,
    "percent": 5
   },
   "noSalary": {
-   "count": 1544,
-   "percent": 91
+   "count": 1484,
+   "percent": 90
   },
   "topUnclassifiedTitles": [
    {
