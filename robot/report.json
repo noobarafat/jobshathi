@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-19T08:33:36+06:00",
-  "finishedAt": "2026-12-19T08:36:32+06:00",
-  "newPostsCollected": 70,
-  "postsInFile": 1645,
-  "fileBytes": 1167579
+  "startedAt": "2026-12-19T19:31:36+06:00",
+  "finishedAt": "2026-12-19T19:33:31+06:00",
+  "newPostsCollected": 37,
+  "postsInFile": 1646,
+  "fileBytes": 1168211
  },
  "size": {
-  "fileBytes": 1167579,
-  "downloadBytes": 175755,
+  "fileBytes": 1168211,
+  "downloadBytes": 175848,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 36,
-  "alljobs": 34,
+  "nextjobz": 37,
+  "alljobs": 0,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -33,7 +33,7 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 408,
-  "NextJobz": 1155,
+  "NextJobz": 1156,
   "SmartRecruiters": 34,
   "Jobicy": 5,
   "Lever": 11,
@@ -43,11 +43,11 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 61,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 70,
+  "merged": 36,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 36
+   "collected": 37
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 34
+   "collected": 0
   },
   {
    "id": "remote",
@@ -223,18 +223,18 @@
   }
  ],
  "keywords": {
-  "postsRead": 36,
-  "postsWithSkills": 21,
+  "postsRead": 37,
+  "postsWithSkills": 22,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 324,
+  "withoutPlace": 290,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 324
+  "stillWithoutPlace": 290
  },
  "slim": {
-  "websiteLeftOut": 24,
+  "websiteLeftOut": 12,
   "educationShortened": 23,
   "educationLeftLong": 4,
   "keptLongToKeepMatching": 4,
@@ -267,8 +267,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 38,
-  "alljobs.teletalk.com.bd": 37,
+  "nextjobz.com.bd": 39,
+  "alljobs.teletalk.com.bd": 3,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -282,13 +282,15 @@
   "jsapi.recruiterbox.com": 2
  },
  "blockedByRobotsTxt": [],
- "requestsFailed": [],
+ "requestsFailed": [
+  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/org-list?page=1&limit=20"
+ ],
  "matching": {
-  "postsRead": 1645,
-  "engineReadMs": 975,
+  "postsRead": 1646,
+  "engineReadMs": 1461,
   "postsPerSource": {
    "Alljobs (Teletalk)": 408,
-   "NextJobz": 1155,
+   "NextJobz": 1156,
    "SmartRecruiters": 34,
    "Jobicy": 5,
    "Lever": 11,
@@ -298,7 +300,7 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1114,
+   "title": 1115,
    "category": 261,
    "keyword": 241,
    "spelling": 11,
@@ -414,7 +416,7 @@
    "percent": 5
   },
   "noSalary": {
-   "count": 1484,
+   "count": 1485,
    "percent": 90
   },
   "topUnclassifiedTitles": [

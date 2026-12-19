@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19T08:33:36+06:00",
- "count": 1645,
+ "updatedAt": "2026-12-19T19:31:36+06:00",
+ "count": 1646,
  "jobs": [
   {
    "id": "alljobs:GJOB15831",
@@ -15581,6 +15581,23 @@
    "source": "NextJobz",
    "url": "https://nextjobz.com.bd/jobs/senior-executive-executive-sales-isp-dhaka-banani-gulshan-mirpur-motijheel-uttara-IJOB202687302",
    "site": "https://nextjobz.com.bd/company/netcom-internet-service-286779"
+  },
+  {
+   "id": "nextjobz:IJOB202687034",
+   "title": "Sales Executive",
+   "company": "MyZoo Asia Limited",
+   "cat": "Marketing / Sales",
+   "loc": "Dhaka",
+   "type": "Full-time",
+   "salary": "Negotiable",
+   "exp": "2 years",
+   "req": "Field Sales, Target Achievement, New Business Development, Sales Targets, Sales Management, Business Development, Merchant acquisition",
+   "postedAt": "2026-11-30",
+   "deadline": "2026-12-29",
+   "vacancies": 5,
+   "source": "NextJobz",
+   "url": "https://nextjobz.com.bd/jobs/sales-executive-dhaka-IJOB202687034",
+   "site": "https://nextjobz.com.bd/company/myzoo-asia-limited-293393"
   },
   {
    "id": "nextjobz:IJOB202686622",
