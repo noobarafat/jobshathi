@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-20T08:16:46+06:00",
-  "finishedAt": "2026-12-20T08:22:13+06:00",
-  "newPostsCollected": 71,
-  "postsInFile": 1573,
-  "fileBytes": 1112863
+  "startedAt": "2026-12-20T19:43:44+06:00",
+  "finishedAt": "2026-12-20T19:47:47+06:00",
+  "newPostsCollected": 103,
+  "postsInFile": 1607,
+  "fileBytes": 1134676
  },
  "size": {
-  "fileBytes": 1112863,
-  "downloadBytes": 166600,
+  "fileBytes": 1134676,
+  "downloadBytes": 169567,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 44,
-  "alljobs": 27,
+  "nextjobz": 53,
+  "alljobs": 50,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 394,
-  "NextJobz": 1097,
+  "Alljobs (Teletalk)": 410,
+  "NextJobz": 1115,
   "SmartRecruiters": 34,
   "Jobicy": 5,
   "Lever": 11,
@@ -43,11 +43,11 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 82,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 62,
+  "merged": 69,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 44
+   "collected": 53
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 27
+   "collected": 50
   },
   {
    "id": "remote",
@@ -223,19 +223,19 @@
   }
  ],
  "keywords": {
-  "postsRead": 44,
-  "postsWithSkills": 26,
+  "postsRead": 53,
+  "postsWithSkills": 37,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 317,
+  "withoutPlace": 325,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 317
+  "stillWithoutPlace": 325
  },
  "slim": {
-  "websiteLeftOut": 29,
-  "educationShortened": 23,
+  "websiteLeftOut": 53,
+  "educationShortened": 24,
   "educationLeftLong": 3,
   "keptLongToKeepMatching": 3,
   "skillsMovedToKeywords": 0
@@ -267,8 +267,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 46,
-  "alljobs.teletalk.com.bd": 56,
+  "nextjobz.com.bd": 55,
+  "alljobs.teletalk.com.bd": 53,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -282,21 +282,13 @@
   "jsapi.recruiterbox.com": 2
  },
  "blockedByRobotsTxt": [],
- "requestsFailed": [
-  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15568",
-  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15572",
-  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15562",
-  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15533",
-  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15539",
-  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15571",
-  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15548"
- ],
+ "requestsFailed": [],
  "matching": {
-  "postsRead": 1573,
-  "engineReadMs": 1422,
+  "postsRead": 1607,
+  "engineReadMs": 1111,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 394,
-   "NextJobz": 1097,
+   "Alljobs (Teletalk)": 410,
+   "NextJobz": 1115,
    "SmartRecruiters": 34,
    "Jobicy": 5,
    "Lever": 11,
@@ -306,10 +298,10 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1069,
-   "category": 244,
-   "keyword": 233,
-   "spelling": 10,
+   "title": 1094,
+   "category": 251,
+   "keyword": 234,
+   "spelling": 11,
    "none": 4,
    "skills": 13
   },
@@ -340,12 +332,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 294,
+   "count": 302,
    "percent": 19
   },
   "noLocationFound": {
-   "count": 275,
-   "percent": 17,
+   "count": 290,
+   "percent": 18,
    "examples": [
     {
      "title": "Office Support Staff",
@@ -360,61 +352,61 @@
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Office Assistant-cum-Computer Typist",
-     "company": "Ministry of Religious Affairs (MORA)",
+     "title": "Upper Division Assistant",
+     "company": "Customs Intelligence & Investigation Directorate(CIID)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Office Assistant",
-     "company": "Ministry of Religious Affairs (MORA)",
+     "title": "Driver",
+     "company": "Customs Intelligence & Investigation Directorate(CIID)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Assistant Teacher (Business Studies)",
-     "company": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
+     "title": "Stenotypist-Cum-Computer Operator",
+     "company": "Customs Intelligence & Investigation Directorate(CIID)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Assistant Teacher (Mathematics)",
-     "company": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
+     "title": "Cashier",
+     "company": "Customs Intelligence & Investigation Directorate(CIID)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Assistant Teacher (English)",
-     "company": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
+     "title": "Sepoy",
+     "company": "Customs Intelligence & Investigation Directorate(CIID)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Assistant Teacher (Bangla)",
-     "company": "Titas Gas Transmission & Distribution PLC( TGTDPLC)",
+     "title": "Stenographer-Cum-Computer Operator",
+     "company": "Customs Intelligence & Investigation Directorate(CIID)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Statistical Assistant",
-     "company": "Bangladesh Bureau of Statistics(BBS)",
+     "title": "Computer Operator",
+     "company": "Customs Intelligence & Investigation Directorate(CIID)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Editing and Coding Assistant",
-     "company": "Bangladesh Bureau of Statistics(BBS)",
+     "title": "Office Support Staff",
+     "company": "Customs Intelligence & Investigation Directorate(CIID)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 538,
+   "count": 554,
    "percent": 34
   },
   "noSkillFound": {
-   "count": 468,
+   "count": 485,
    "percent": 30
   },
   "noDeadline": {
@@ -422,8 +414,8 @@
    "percent": 5
   },
   "noSalary": {
-   "count": 1409,
-   "percent": 90
+   "count": 1438,
+   "percent": 89
   },
   "topUnclassifiedTitles": [
    {
