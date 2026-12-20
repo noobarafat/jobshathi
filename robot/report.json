@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-19T19:31:36+06:00",
-  "finishedAt": "2026-12-19T19:33:31+06:00",
-  "newPostsCollected": 37,
-  "postsInFile": 1646,
-  "fileBytes": 1168211
+  "startedAt": "2026-12-20T08:16:46+06:00",
+  "finishedAt": "2026-12-20T08:22:13+06:00",
+  "newPostsCollected": 71,
+  "postsInFile": 1573,
+  "fileBytes": 1112863
  },
  "size": {
-  "fileBytes": 1168211,
-  "downloadBytes": 175848,
+  "fileBytes": 1112863,
+  "downloadBytes": 166600,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 37,
-  "alljobs": 0,
+  "nextjobz": 44,
+  "alljobs": 27,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 408,
-  "NextJobz": 1156,
+  "Alljobs (Teletalk)": 394,
+  "NextJobz": 1097,
   "SmartRecruiters": 34,
   "Jobicy": 5,
   "Lever": 11,
@@ -43,11 +43,11 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 82,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 36,
+  "merged": 62,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 37
+   "collected": 44
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 0
+   "collected": 27
   },
   {
    "id": "remote",
@@ -223,21 +223,21 @@
   }
  ],
  "keywords": {
-  "postsRead": 37,
-  "postsWithSkills": 22,
+  "postsRead": 44,
+  "postsWithSkills": 26,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 290,
+  "withoutPlace": 317,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 290
+  "stillWithoutPlace": 317
  },
  "slim": {
-  "websiteLeftOut": 12,
+  "websiteLeftOut": 29,
   "educationShortened": 23,
-  "educationLeftLong": 4,
-  "keptLongToKeepMatching": 4,
+  "educationLeftLong": 3,
+  "keptLongToKeepMatching": 3,
   "skillsMovedToKeywords": 0
  },
  "repaired": {
@@ -267,8 +267,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 39,
-  "alljobs.teletalk.com.bd": 3,
+  "nextjobz.com.bd": 46,
+  "alljobs.teletalk.com.bd": 56,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -283,14 +283,20 @@
  },
  "blockedByRobotsTxt": [],
  "requestsFailed": [
-  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/org-list?page=1&limit=20"
+  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15568",
+  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15572",
+  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15562",
+  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15533",
+  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15539",
+  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15571",
+  "https://alljobs.teletalk.com.bd/api/v1/govt-jobs/public-details?id=15548"
  ],
  "matching": {
-  "postsRead": 1646,
-  "engineReadMs": 1461,
+  "postsRead": 1573,
+  "engineReadMs": 1422,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 408,
-   "NextJobz": 1156,
+   "Alljobs (Teletalk)": 394,
+   "NextJobz": 1097,
    "SmartRecruiters": 34,
    "Jobicy": 5,
    "Lever": 11,
@@ -300,12 +306,12 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1115,
-   "category": 261,
-   "keyword": 241,
-   "spelling": 11,
+   "title": 1069,
+   "category": 244,
+   "keyword": 233,
+   "spelling": 10,
    "none": 4,
-   "skills": 14
+   "skills": 13
   },
   "noFieldFound": {
    "count": 4,
@@ -334,12 +340,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 313,
+   "count": 294,
    "percent": 19
   },
   "noLocationFound": {
-   "count": 289,
-   "percent": 18,
+   "count": 275,
+   "percent": 17,
    "examples": [
     {
      "title": "Office Support Staff",
@@ -404,11 +410,11 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 552,
+   "count": 538,
    "percent": 34
   },
   "noSkillFound": {
-   "count": 488,
+   "count": 468,
    "percent": 30
   },
   "noDeadline": {
@@ -416,7 +422,7 @@
    "percent": 5
   },
   "noSalary": {
-   "count": 1485,
+   "count": 1409,
    "percent": 90
   },
   "topUnclassifiedTitles": [
