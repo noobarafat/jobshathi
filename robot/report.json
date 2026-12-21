@@ -1,27 +1,27 @@
 {
  "run": {
-  "startedAt": "2026-12-21T08:33:59+06:00",
-  "finishedAt": "2026-12-21T08:36:53+06:00",
-  "newPostsCollected": 69,
-  "postsInFile": 1545,
-  "fileBytes": 1092327
+  "startedAt": "2026-12-21T23:08:59+06:00",
+  "finishedAt": "2026-12-21T23:13:18+06:00",
+  "newPostsCollected": 107,
+  "postsInFile": 1581,
+  "fileBytes": 1115385
  },
  "size": {
-  "fileBytes": 1092327,
-  "downloadBytes": 163710,
+  "fileBytes": 1115385,
+  "downloadBytes": 166536,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 35,
-  "alljobs": 34,
-  "remote": 0,
+  "nextjobz": 54,
+  "alljobs": 51,
+  "remote": 1,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
   "sr-niftycoders": 0,
   "sr-portonics": 0,
-  "sr-optimizely": 0,
+  "sr-optimizely": 1,
   "lever-fieldnation": 0,
   "ft-shikho": 0,
   "ft-technext": 0,
@@ -32,24 +32,24 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 383,
-  "NextJobz": 1080,
-  "SmartRecruiters": 34,
+  "Alljobs (Teletalk)": 400,
+  "NextJobz": 1099,
+  "Himalayas": 3,
+  "SmartRecruiters": 33,
   "Jobicy": 5,
   "Lever": 11,
   "Remote OK": 5,
-  "Himalayas": 2,
   "Trakstar Hire": 3,
   "Freshteam": 22
  },
  "removed": {
-  "expired": 62,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
   "merged": 69,
   "no_title": 0,
-  "closed_on_company_board": 0,
+  "closed_on_company_board": 2,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,19 +60,19 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 35
+   "collected": 54
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 34
+   "collected": 51
   },
   {
    "id": "remote",
    "type": "remote_boards",
    "enabled": true,
-   "collected": 0
+   "collected": 1
   },
   {
    "id": "companies",
@@ -100,7 +100,7 @@
    "type": "smartrecruiters",
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
-   "listed": 5,
+   "listed": 4,
    "collected": 0
   },
   {
@@ -108,7 +108,7 @@
    "type": "smartrecruiters",
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
-   "listed": 2,
+   "listed": 1,
    "collected": 0
   },
   {
@@ -124,8 +124,8 @@
    "type": "smartrecruiters",
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
-   "listed": 9,
-   "collected": 0
+   "listed": 10,
+   "collected": 1
   },
   {
    "id": "lever-fieldnation",
@@ -223,19 +223,19 @@
   }
  ],
  "keywords": {
-  "postsRead": 35,
-  "postsWithSkills": 20,
+  "postsRead": 55,
+  "postsWithSkills": 29,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 325,
+  "withoutPlace": 335,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 325
+  "stillWithoutPlace": 335
  },
  "slim": {
-  "websiteLeftOut": 23,
-  "educationShortened": 23,
+  "websiteLeftOut": 58,
+  "educationShortened": 24,
   "educationLeftLong": 3,
   "keptLongToKeepMatching": 3,
   "skillsMovedToKeywords": 0
@@ -267,12 +267,13 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 37,
-  "alljobs.teletalk.com.bd": 37,
+  "nextjobz.com.bd": 56,
+  "alljobs.teletalk.com.bd": 54,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
-  "careers.smartrecruiters.com": 11,
+  "careers.smartrecruiters.com": 12,
+  "jobs.smartrecruiters.com": 1,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -284,23 +285,23 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1545,
-  "engineReadMs": 739,
+  "postsRead": 1581,
+  "engineReadMs": 1020,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 383,
-   "NextJobz": 1080,
-   "SmartRecruiters": 34,
+   "Alljobs (Teletalk)": 400,
+   "NextJobz": 1099,
+   "Himalayas": 3,
+   "SmartRecruiters": 33,
    "Jobicy": 5,
    "Lever": 11,
    "Remote OK": 5,
-   "Himalayas": 2,
    "Trakstar Hire": 3,
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1049,
-   "category": 239,
-   "keyword": 231,
+   "title": 1072,
+   "category": 251,
+   "keyword": 232,
    "spelling": 10,
    "none": 4,
    "skills": 12
@@ -332,89 +333,89 @@
    ]
   },
   "noRoleFound": {
-   "count": 287,
+   "count": 299,
    "percent": 19
   },
   "noLocationFound": {
-   "count": 283,
-   "percent": 18,
+   "count": 301,
+   "percent": 19,
    "examples": [
     {
-     "title": "Office Support Staff",
-     "company": "Anti-Corruption Commission(ACC)",
+     "title": "Assistant Naval Architect/Project Officer",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Constable",
-     "company": "Anti-Corruption Commission(ACC)",
+     "title": "Medical Officer",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Upper Division Assistant",
-     "company": "Customs Intelligence & Investigation Directorate(CIID)",
+     "title": "Assistant Co-Ordination Officer/Equivalent (General pool)",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Master Pilot",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
      "title": "Driver",
-     "company": "Customs Intelligence & Investigation Directorate(CIID)",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Stenotypist-Cum-Computer Operator",
-     "company": "Customs Intelligence & Investigation Directorate(CIID)",
+     "title": "Senior Instructor (Engine)",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Cashier",
-     "company": "Customs Intelligence & Investigation Directorate(CIID)",
+     "title": "Instructor (Engine)",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Sepoy",
-     "company": "Customs Intelligence & Investigation Directorate(CIID)",
+     "title": "Instructor (Dredger)",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Stenographer-Cum-Computer Operator",
-     "company": "Customs Intelligence & Investigation Directorate(CIID)",
+     "title": "Demonstrator (Workshop)",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     },
     {
-     "title": "Computer Operator",
-     "company": "Customs Intelligence & Investigation Directorate(CIID)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Office Support Staff",
-     "company": "Customs Intelligence & Investigation Directorate(CIID)",
+     "title": "Greaser",
+     "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 524,
+   "count": 539,
    "percent": 34
   },
   "noSkillFound": {
-   "count": 459,
+   "count": 481,
    "percent": 30
   },
   "noDeadline": {
-   "count": 80,
+   "count": 79,
    "percent": 5
   },
   "noSalary": {
-   "count": 1377,
+   "count": 1411,
    "percent": 89
   },
   "topUnclassifiedTitles": [
