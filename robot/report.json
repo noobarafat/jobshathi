@@ -1,27 +1,27 @@
 {
  "run": {
-  "startedAt": "2026-12-21T23:08:59+06:00",
-  "finishedAt": "2026-12-21T23:13:18+06:00",
-  "newPostsCollected": 107,
-  "postsInFile": 1581,
-  "fileBytes": 1115385
+  "startedAt": "2026-12-22T10:06:27+06:00",
+  "finishedAt": "2026-12-22T10:09:41+06:00",
+  "newPostsCollected": 75,
+  "postsInFile": 1531,
+  "fileBytes": 1080273
  },
  "size": {
-  "fileBytes": 1115385,
-  "downloadBytes": 166536,
+  "fileBytes": 1080273,
+  "downloadBytes": 161177,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 54,
-  "alljobs": 51,
-  "remote": 1,
+  "nextjobz": 41,
+  "alljobs": 34,
+  "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
   "sr-gigalogy": 0,
   "sr-niftycoders": 0,
   "sr-portonics": 0,
-  "sr-optimizely": 1,
+  "sr-optimizely": 0,
   "lever-fieldnation": 0,
   "ft-shikho": 0,
   "ft-technext": 0,
@@ -32,24 +32,24 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 400,
-  "NextJobz": 1099,
+  "Alljobs (Teletalk)": 377,
+  "NextJobz": 1075,
   "Himalayas": 3,
   "SmartRecruiters": 33,
-  "Jobicy": 5,
+  "Jobicy": 3,
   "Lever": 11,
-  "Remote OK": 5,
+  "Remote OK": 4,
   "Trakstar Hire": 3,
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
-  "too_old": 0,
+  "expired": 54,
+  "too_old": 3,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 69,
+  "merged": 68,
   "no_title": 0,
-  "closed_on_company_board": 2,
+  "closed_on_company_board": 0,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,19 +60,19 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 54
+   "collected": 41
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 51
+   "collected": 34
   },
   {
    "id": "remote",
    "type": "remote_boards",
    "enabled": true,
-   "collected": 1
+   "collected": 0
   },
   {
    "id": "companies",
@@ -125,7 +125,7 @@
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
    "listed": 10,
-   "collected": 1
+   "collected": 0
   },
   {
    "id": "lever-fieldnation",
@@ -223,8 +223,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 55,
-  "postsWithSkills": 29,
+  "postsRead": 41,
+  "postsWithSkills": 20,
   "ran": true
  },
  "governmentPlaces": {
@@ -234,10 +234,10 @@
   "stillWithoutPlace": 335
  },
  "slim": {
-  "websiteLeftOut": 58,
-  "educationShortened": 24,
-  "educationLeftLong": 3,
-  "keptLongToKeepMatching": 3,
+  "websiteLeftOut": 23,
+  "educationShortened": 29,
+  "educationLeftLong": 2,
+  "keptLongToKeepMatching": 2,
   "skillsMovedToKeywords": 0
  },
  "repaired": {
@@ -267,13 +267,12 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 56,
-  "alljobs.teletalk.com.bd": 54,
+  "nextjobz.com.bd": 43,
+  "alljobs.teletalk.com.bd": 37,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
   "careers.smartrecruiters.com": 12,
-  "jobs.smartrecruiters.com": 1,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -285,29 +284,29 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1581,
-  "engineReadMs": 1020,
+  "postsRead": 1531,
+  "engineReadMs": 1099,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 400,
-   "NextJobz": 1099,
+   "Alljobs (Teletalk)": 377,
+   "NextJobz": 1075,
    "Himalayas": 3,
    "SmartRecruiters": 33,
-   "Jobicy": 5,
+   "Jobicy": 3,
    "Lever": 11,
-   "Remote OK": 5,
+   "Remote OK": 4,
    "Trakstar Hire": 3,
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1072,
-   "category": 251,
-   "keyword": 232,
-   "spelling": 10,
-   "none": 4,
-   "skills": 12
+   "title": 1032,
+   "category": 249,
+   "keyword": 227,
+   "spelling": 9,
+   "none": 3,
+   "skills": 11
   },
   "noFieldFound": {
-   "count": 4,
+   "count": 3,
    "percent": 0,
    "examples": [
     {
@@ -324,21 +323,16 @@
      "title": "Associate, Payment Integrity",
      "company": "Oscar Health",
      "source": "Remote OK"
-    },
-    {
-     "title": "Finnish Tech Linguistic Tester",
-     "company": "Welo Global",
-     "source": "Jobicy"
     }
    ]
   },
   "noRoleFound": {
-   "count": 299,
+   "count": 293,
    "percent": 19
   },
   "noLocationFound": {
-   "count": 301,
-   "percent": 19,
+   "count": 305,
+   "percent": 20,
    "examples": [
     {
      "title": "Assistant Naval Architect/Project Officer",
@@ -403,19 +397,19 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 539,
+   "count": 519,
    "percent": 34
   },
   "noSkillFound": {
-   "count": 481,
+   "count": 462,
    "percent": 30
   },
   "noDeadline": {
-   "count": 79,
+   "count": 76,
    "percent": 5
   },
   "noSalary": {
-   "count": 1411,
+   "count": 1356,
    "percent": 89
   },
   "topUnclassifiedTitles": [
@@ -451,17 +445,6 @@
      "programming"
     ],
     "suggestion": "no close role; may need a new role in src/taxonomy.js"
-   },
-   {
-    "title": "Finnish Tech Linguistic Tester",
-    "count": 1,
-    "sources": [
-     "Jobicy"
-    ],
-    "portalCategory": [
-     "QA & Testing"
-    ],
-    "suggestion": "add \"finnish tech linguistic tester\" to syn of role \"sqa\" (SQA / Software Tester) in src/taxonomy.js"
    }
   ],
   "note": "suggestion lines are proposals only; src/taxonomy.js is never changed by the robot"
