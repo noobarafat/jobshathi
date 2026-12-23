@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-23T09:35:28+06:00",
-  "finishedAt": "2026-12-23T09:38:23+06:00",
-  "newPostsCollected": 68,
-  "postsInFile": 1489,
-  "fileBytes": 1050173
+  "startedAt": "2026-12-23T21:08:32+06:00",
+  "finishedAt": "2026-12-23T21:12:16+06:00",
+  "newPostsCollected": 93,
+  "postsInFile": 1514,
+  "fileBytes": 1067709
  },
  "size": {
-  "fileBytes": 1050173,
-  "downloadBytes": 155533,
+  "fileBytes": 1067709,
+  "downloadBytes": 158312,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 34,
-  "alljobs": 34,
+  "nextjobz": 50,
+  "alljobs": 43,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 371,
-  "NextJobz": 1039,
+  "Alljobs (Teletalk)": 380,
+  "NextJobz": 1055,
   "Himalayas": 3,
   "SmartRecruiters": 33,
   "Jobicy": 3,
@@ -43,7 +43,7 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 73,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 34
+   "collected": 50
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 34
+   "collected": 43
   },
   {
    "id": "remote",
@@ -132,8 +132,9 @@
    "type": "lever",
    "enabled": true,
    "how": "public postings API",
-   "listed": 11,
-   "collected": 0
+   "listed": 0,
+   "collected": 0,
+   "note": "lists nothing now; kept its 11 posts in case the page changed"
   },
   {
    "id": "ft-shikho",
@@ -223,18 +224,18 @@
   }
  ],
  "keywords": {
-  "postsRead": 34,
-  "postsWithSkills": 19,
+  "postsRead": 50,
+  "postsWithSkills": 30,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 333,
+  "withoutPlace": 338,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 333
+  "stillWithoutPlace": 338
  },
  "slim": {
-  "websiteLeftOut": 23,
+  "websiteLeftOut": 45,
   "educationShortened": 23,
   "educationLeftLong": 2,
   "keptLongToKeepMatching": 2,
@@ -267,8 +268,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 36,
-  "alljobs.teletalk.com.bd": 37,
+  "nextjobz.com.bd": 52,
+  "alljobs.teletalk.com.bd": 46,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -284,11 +285,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1489,
-  "engineReadMs": 1002,
+  "postsRead": 1514,
+  "engineReadMs": 1323,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 371,
-   "NextJobz": 1039,
+   "Alljobs (Teletalk)": 380,
+   "NextJobz": 1055,
    "Himalayas": 3,
    "SmartRecruiters": 33,
    "Jobicy": 3,
@@ -298,9 +299,9 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1007,
-   "category": 244,
-   "keyword": 216,
+   "title": 1028,
+   "category": 247,
+   "keyword": 217,
    "spelling": 9,
    "none": 3,
    "skills": 10
@@ -327,13 +328,43 @@
    ]
   },
   "noRoleFound": {
-   "count": 286,
+   "count": 289,
    "percent": 19
   },
   "noLocationFound": {
-   "count": 306,
+   "count": 311,
    "percent": 21,
    "examples": [
+    {
+     "title": "Office Support Staff",
+     "company": "Office of the Chief Conservator of Forests(CCFFD)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Surveyor",
+     "company": "Office of the Chief Conservator of Forests(CCFFD)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Stenotypist cum-Computer Operator",
+     "company": "Office of the Chief Conservator of Forests(CCFFD)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Office Assistant cum Computer Typist",
+     "company": "Office of the Chief Conservator of Forests(CCFFD)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Draftsman (Non-Diploma Holder)",
+     "company": "Office of the Chief Conservator of Forests(CCFFD)",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
     {
      "title": "Assistant Naval Architect/Project Officer",
      "company": "Bangladesh Inland Water Transport Authority BIWTA",
@@ -363,53 +394,23 @@
      "company": "Bangladesh Inland Water Transport Authority BIWTA",
      "loc": "",
      "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Senior Instructor (Engine)",
-     "company": "Bangladesh Inland Water Transport Authority BIWTA",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Instructor (Engine)",
-     "company": "Bangladesh Inland Water Transport Authority BIWTA",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Instructor (Dredger)",
-     "company": "Bangladesh Inland Water Transport Authority BIWTA",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Demonstrator (Workshop)",
-     "company": "Bangladesh Inland Water Transport Authority BIWTA",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Greaser",
-     "company": "Bangladesh Inland Water Transport Authority BIWTA",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 518,
+   "count": 532,
    "percent": 35
   },
   "noSkillFound": {
-   "count": 454,
-   "percent": 30
+   "count": 464,
+   "percent": 31
   },
   "noDeadline": {
    "count": 76,
    "percent": 5
   },
   "noSalary": {
-   "count": 1316,
+   "count": 1337,
    "percent": 88
   },
   "topUnclassifiedTitles": [
