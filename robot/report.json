@@ -1,19 +1,19 @@
 {
  "run": {
-  "startedAt": "2026-12-22T21:16:07+06:00",
-  "finishedAt": "2026-12-22T21:20:04+06:00",
-  "newPostsCollected": 99,
-  "postsInFile": 1562,
-  "fileBytes": 1103830
+  "startedAt": "2026-12-23T09:35:28+06:00",
+  "finishedAt": "2026-12-23T09:38:23+06:00",
+  "newPostsCollected": 68,
+  "postsInFile": 1489,
+  "fileBytes": 1050173
  },
  "size": {
-  "fileBytes": 1103830,
-  "downloadBytes": 164549,
+  "fileBytes": 1050173,
+  "downloadBytes": 155533,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 65,
+  "nextjobz": 34,
   "alljobs": 34,
   "remote": 0,
   "sr-polygon": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 377,
-  "NextJobz": 1106,
+  "Alljobs (Teletalk)": 371,
+  "NextJobz": 1039,
   "Himalayas": 3,
   "SmartRecruiters": 33,
   "Jobicy": 3,
@@ -43,7 +43,7 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 73,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
@@ -60,7 +60,7 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 65
+   "collected": 34
   },
   {
    "id": "alljobs",
@@ -223,8 +223,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 65,
-  "postsWithSkills": 39,
+  "postsRead": 34,
+  "postsWithSkills": 19,
   "ran": true
  },
  "governmentPlaces": {
@@ -234,8 +234,8 @@
   "stillWithoutPlace": 333
  },
  "slim": {
-  "websiteLeftOut": 45,
-  "educationShortened": 24,
+  "websiteLeftOut": 23,
+  "educationShortened": 23,
   "educationLeftLong": 2,
   "keptLongToKeepMatching": 2,
   "skillsMovedToKeywords": 0
@@ -267,7 +267,7 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 67,
+  "nextjobz.com.bd": 36,
   "alljobs.teletalk.com.bd": 37,
   "jobicy.com": 1,
   "remoteok.com": 1,
@@ -284,11 +284,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1562,
-  "engineReadMs": 1105,
+  "postsRead": 1489,
+  "engineReadMs": 1002,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 377,
-   "NextJobz": 1106,
+   "Alljobs (Teletalk)": 371,
+   "NextJobz": 1039,
    "Himalayas": 3,
    "SmartRecruiters": 33,
    "Jobicy": 3,
@@ -298,12 +298,12 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1056,
-   "category": 254,
-   "keyword": 229,
+   "title": 1007,
+   "category": 244,
+   "keyword": 216,
    "spelling": 9,
    "none": 3,
-   "skills": 11
+   "skills": 10
   },
   "noFieldFound": {
    "count": 3,
@@ -327,12 +327,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 299,
+   "count": 286,
    "percent": 19
   },
   "noLocationFound": {
    "count": 306,
-   "percent": 20,
+   "percent": 21,
    "examples": [
     {
      "title": "Assistant Naval Architect/Project Officer",
@@ -397,11 +397,11 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 525,
-   "percent": 34
+   "count": 518,
+   "percent": 35
   },
   "noSkillFound": {
-   "count": 462,
+   "count": 454,
    "percent": 30
   },
   "noDeadline": {
@@ -409,8 +409,8 @@
    "percent": 5
   },
   "noSalary": {
-   "count": 1384,
-   "percent": 89
+   "count": 1316,
+   "percent": 88
   },
   "topUnclassifiedTitles": [
    {
