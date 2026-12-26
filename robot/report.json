@@ -1,19 +1,19 @@
 {
  "run": {
-  "startedAt": "2026-12-26T09:18:01+06:00",
-  "finishedAt": "2026-12-26T09:19:43+06:00",
-  "newPostsCollected": 32,
-  "postsInFile": 1297,
-  "fileBytes": 912106
+  "startedAt": "2026-12-26T20:25:33+06:00",
+  "finishedAt": "2026-12-26T20:27:29+06:00",
+  "newPostsCollected": 39,
+  "postsInFile": 1305,
+  "fileBytes": 917744
  },
  "size": {
-  "fileBytes": 912106,
-  "downloadBytes": 134884,
+  "fileBytes": 917744,
+  "downloadBytes": 135690,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 32,
+  "nextjobz": 39,
   "alljobs": 0,
   "remote": 0,
   "sr-polygon": 0,
@@ -33,7 +33,7 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 309,
-  "NextJobz": 907,
+  "NextJobz": 915,
   "Himalayas": 6,
   "SmartRecruiters": 33,
   "Jobicy": 3,
@@ -43,7 +43,7 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 62,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
@@ -60,7 +60,7 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 32
+   "collected": 39
   },
   {
    "id": "alljobs",
@@ -224,8 +224,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 32,
-  "postsWithSkills": 17,
+  "postsRead": 39,
+  "postsWithSkills": 18,
   "ran": true
  },
  "governmentPlaces": {
@@ -235,7 +235,7 @@
   "stillWithoutPlace": 252
  },
  "slim": {
-  "websiteLeftOut": 9,
+  "websiteLeftOut": 16,
   "educationShortened": 23,
   "educationLeftLong": 2,
   "keptLongToKeepMatching": 2,
@@ -268,7 +268,7 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 34,
+  "nextjobz.com.bd": 41,
   "alljobs.teletalk.com.bd": 3,
   "jobicy.com": 1,
   "remoteok.com": 1,
@@ -285,11 +285,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1297,
-  "engineReadMs": 638,
+  "postsRead": 1305,
+  "engineReadMs": 658,
   "postsPerSource": {
    "Alljobs (Teletalk)": 309,
-   "NextJobz": 907,
+   "NextJobz": 915,
    "Himalayas": 6,
    "SmartRecruiters": 33,
    "Jobicy": 3,
@@ -299,9 +299,9 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 879,
+   "title": 885,
+   "category": 216,
    "keyword": 186,
-   "category": 214,
    "spelling": 9,
    "none": 2,
    "skills": 7
@@ -323,7 +323,7 @@
    ]
   },
   "noRoleFound": {
-   "count": 248,
+   "count": 250,
    "percent": 19
   },
   "noLocationFound": {
@@ -393,7 +393,7 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 454,
+   "count": 461,
    "percent": 35
   },
   "noSkillFound": {
@@ -405,7 +405,7 @@
    "percent": 6
   },
   "noSalary": {
-   "count": 1129,
+   "count": 1137,
    "percent": 87
   },
   "topUnclassifiedTitles": [
