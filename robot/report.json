@@ -1,19 +1,19 @@
 {
  "run": {
-  "startedAt": "2026-12-26T20:25:33+06:00",
-  "finishedAt": "2026-12-26T20:27:29+06:00",
-  "newPostsCollected": 39,
-  "postsInFile": 1305,
-  "fileBytes": 917744
+  "startedAt": "2026-12-27T08:47:38+06:00",
+  "finishedAt": "2026-12-27T08:49:19+06:00",
+  "newPostsCollected": 31,
+  "postsInFile": 1241,
+  "fileBytes": 868387
  },
  "size": {
-  "fileBytes": 917744,
-  "downloadBytes": 135690,
+  "fileBytes": 868387,
+  "downloadBytes": 127441,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 39,
+  "nextjobz": 31,
   "alljobs": 0,
   "remote": 0,
   "sr-polygon": 0,
@@ -33,7 +33,7 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 309,
-  "NextJobz": 915,
+  "NextJobz": 851,
   "Himalayas": 6,
   "SmartRecruiters": 33,
   "Jobicy": 3,
@@ -43,11 +43,11 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 66,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 31,
+  "merged": 29,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -60,7 +60,7 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 39
+   "collected": 31
   },
   {
    "id": "alljobs",
@@ -224,8 +224,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 39,
-  "postsWithSkills": 18,
+  "postsRead": 31,
+  "postsWithSkills": 16,
   "ran": true
  },
  "governmentPlaces": {
@@ -235,7 +235,7 @@
   "stillWithoutPlace": 252
  },
  "slim": {
-  "websiteLeftOut": 16,
+  "websiteLeftOut": 8,
   "educationShortened": 23,
   "educationLeftLong": 2,
   "keptLongToKeepMatching": 2,
@@ -268,7 +268,7 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 41,
+  "nextjobz.com.bd": 33,
   "alljobs.teletalk.com.bd": 3,
   "jobicy.com": 1,
   "remoteok.com": 1,
@@ -285,11 +285,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1305,
-  "engineReadMs": 658,
+  "postsRead": 1241,
+  "engineReadMs": 841,
   "postsPerSource": {
    "Alljobs (Teletalk)": 309,
-   "NextJobz": 915,
+   "NextJobz": 851,
    "Himalayas": 6,
    "SmartRecruiters": 33,
    "Jobicy": 3,
@@ -299,9 +299,9 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 885,
-   "category": 216,
-   "keyword": 186,
+   "title": 836,
+   "category": 210,
+   "keyword": 177,
    "spelling": 9,
    "none": 2,
    "skills": 7
@@ -323,12 +323,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 250,
-   "percent": 19
+   "count": 243,
+   "percent": 20
   },
   "noLocationFound": {
    "count": 259,
-   "percent": 20,
+   "percent": 21,
    "examples": [
     {
      "title": "Office Support Staff",
@@ -393,19 +393,19 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 461,
-   "percent": 35
+   "count": 451,
+   "percent": 36
   },
   "noSkillFound": {
-   "count": 391,
-   "percent": 30
+   "count": 390,
+   "percent": 31
   },
   "noDeadline": {
    "count": 75,
    "percent": 6
   },
   "noSalary": {
-   "count": 1137,
+   "count": 1074,
    "percent": 87
   },
   "topUnclassifiedTitles": [
