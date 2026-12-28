@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-27T20:45:57+06:00",
-  "finishedAt": "2026-12-27T20:49:15+06:00",
-  "newPostsCollected": 79,
-  "postsInFile": 1291,
-  "fileBytes": 902237
+  "startedAt": "2026-12-28T09:12:20+06:00",
+  "finishedAt": "2026-12-28T09:14:34+06:00",
+  "newPostsCollected": 46,
+  "postsInFile": 1301,
+  "fileBytes": 905241
  },
  "size": {
-  "fileBytes": 902237,
-  "downloadBytes": 131186,
+  "fileBytes": 905241,
+  "downloadBytes": 130677,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 70,
-  "alljobs": 10,
+  "nextjobz": 46,
+  "alljobs": 0,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -33,7 +33,7 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 319,
-  "NextJobz": 891,
+  "NextJobz": 901,
   "Himalayas": 6,
   "SmartRecruiters": 33,
   "Jobicy": 3,
@@ -43,15 +43,15 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 12,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 29,
+  "merged": 24,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
-  "held_for_review": 1,
+  "held_for_review": 0,
   "over_size_limit": 0
  },
  "sourceFailures": {},
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 70
+   "collected": 46
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 10
+   "collected": 0
   },
   {
    "id": "remote",
@@ -224,8 +224,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 70,
-  "postsWithSkills": 35,
+  "postsRead": 46,
+  "postsWithSkills": 14,
   "ran": true
  },
  "governmentPlaces": {
@@ -235,8 +235,8 @@
   "stillWithoutPlace": 259
  },
  "slim": {
-  "websiteLeftOut": 58,
-  "educationShortened": 24,
+  "websiteLeftOut": 8,
+  "educationShortened": 40,
   "educationLeftLong": 2,
   "keptLongToKeepMatching": 2,
   "skillsMovedToKeywords": 0
@@ -277,8 +277,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 72,
-  "alljobs.teletalk.com.bd": 13,
+  "nextjobz.com.bd": 48,
+  "alljobs.teletalk.com.bd": 3,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -294,11 +294,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1291,
-  "engineReadMs": 869,
+  "postsRead": 1301,
+  "engineReadMs": 944,
   "postsPerSource": {
    "Alljobs (Teletalk)": 319,
-   "NextJobz": 891,
+   "NextJobz": 901,
    "Himalayas": 6,
    "SmartRecruiters": 33,
    "Jobicy": 3,
@@ -308,9 +308,9 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 877,
-   "category": 214,
-   "keyword": 182,
+   "title": 880,
+   "category": 223,
+   "keyword": 180,
    "spelling": 9,
    "none": 2,
    "skills": 7
@@ -332,12 +332,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 247,
-   "percent": 19
+   "count": 255,
+   "percent": 20
   },
   "noLocationFound": {
-   "count": 267,
-   "percent": 21,
+   "count": 288,
+   "percent": 22,
    "examples": [
     {
      "title": "Assistant Director",
@@ -402,20 +402,20 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 481,
-   "percent": 37
+   "count": 502,
+   "percent": 39
   },
   "noSkillFound": {
-   "count": 400,
-   "percent": 31
+   "count": 420,
+   "percent": 32
   },
   "noDeadline": {
    "count": 75,
    "percent": 6
   },
   "noSalary": {
-   "count": 1122,
-   "percent": 87
+   "count": 1112,
+   "percent": 85
   },
   "topUnclassifiedTitles": [
    {
