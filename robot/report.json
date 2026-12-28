@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-28T09:12:20+06:00",
-  "finishedAt": "2026-12-28T09:14:34+06:00",
-  "newPostsCollected": 46,
-  "postsInFile": 1301,
-  "fileBytes": 905241
+  "startedAt": "2026-12-29T00:06:45+06:00",
+  "finishedAt": "2026-12-29T00:13:14+06:00",
+  "newPostsCollected": 174,
+  "postsInFile": 1440,
+  "fileBytes": 1016932
  },
  "size": {
-  "fileBytes": 905241,
-  "downloadBytes": 130677,
+  "fileBytes": 1016932,
+  "downloadBytes": 148948,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 46,
-  "alljobs": 0,
+  "nextjobz": 172,
+  "alljobs": 2,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -33,9 +33,9 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 319,
-  "NextJobz": 901,
+  "NextJobz": 1041,
   "Himalayas": 6,
-  "SmartRecruiters": 33,
+  "SmartRecruiters": 32,
   "Jobicy": 3,
   "Lever": 11,
   "Remote OK": 3,
@@ -43,13 +43,13 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 12,
+  "expired": 10,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
   "merged": 24,
   "no_title": 0,
-  "closed_on_company_board": 0,
+  "closed_on_company_board": 1,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 46
+   "collected": 172
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 0
+   "collected": 2
   },
   {
    "id": "remote",
@@ -108,7 +108,7 @@
    "type": "smartrecruiters",
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
-   "listed": 1,
+   "listed": 0,
    "collected": 0
   },
   {
@@ -224,22 +224,22 @@
   }
  ],
  "keywords": {
-  "postsRead": 46,
-  "postsWithSkills": 14,
+  "postsRead": 172,
+  "postsWithSkills": 133,
   "ran": true
  },
  "governmentPlaces": {
-  "withoutPlace": 259,
+  "withoutPlace": 261,
   "fromOrgPlacesFile": 0,
   "fromOrganisationName": 0,
-  "stillWithoutPlace": 259
+  "stillWithoutPlace": 261
  },
  "slim": {
-  "websiteLeftOut": 8,
-  "educationShortened": 40,
+  "websiteLeftOut": 25,
+  "educationShortened": 36,
   "educationLeftLong": 2,
   "keptLongToKeepMatching": 2,
-  "skillsMovedToKeywords": 0
+  "skillsMovedToKeywords": 1
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -277,12 +277,12 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 48,
-  "alljobs.teletalk.com.bd": 3,
+  "nextjobz.com.bd": 174,
+  "alljobs.teletalk.com.bd": 5,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
-  "careers.smartrecruiters.com": 12,
+  "careers.smartrecruiters.com": 11,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -294,13 +294,13 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1301,
-  "engineReadMs": 944,
+  "postsRead": 1440,
+  "engineReadMs": 1338,
   "postsPerSource": {
    "Alljobs (Teletalk)": 319,
-   "NextJobz": 901,
+   "NextJobz": 1041,
    "Himalayas": 6,
-   "SmartRecruiters": 33,
+   "SmartRecruiters": 32,
    "Jobicy": 3,
    "Lever": 11,
    "Remote OK": 3,
@@ -308,15 +308,15 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 880,
-   "category": 223,
-   "keyword": 180,
-   "spelling": 9,
-   "none": 2,
-   "skills": 7
+   "title": 976,
+   "category": 238,
+   "keyword": 204,
+   "spelling": 10,
+   "none": 3,
+   "skills": 9
   },
   "noFieldFound": {
-   "count": 2,
+   "count": 3,
    "percent": 0,
    "examples": [
     {
@@ -328,17 +328,34 @@
      "title": "Senior Product Manager, Vendor Products",
      "company": "Field Nation",
      "source": "Lever"
+    },
+    {
+     "title": "House Mothers",
+     "company": "Asian University for Women (AUW)",
+     "source": "NextJobz"
     }
    ]
   },
   "noRoleFound": {
-   "count": 255,
-   "percent": 20
+   "count": 276,
+   "percent": 19
   },
   "noLocationFound": {
-   "count": 288,
-   "percent": 22,
+   "count": 290,
+   "percent": 20,
    "examples": [
+    {
+     "title": "Driver",
+     "company": "Bangladesh Inland Water Transport Corporation BIWTC",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
+    {
+     "title": "Security Guard",
+     "company": "Bangladesh Inland Water Transport Corporation BIWTC",
+     "loc": "",
+     "source": "Alljobs (Teletalk)"
+    },
     {
      "title": "Assistant Director",
      "company": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
@@ -386,36 +403,24 @@
      "company": "Office of the Chief Conservator of Forests(CCFFD)",
      "loc": "",
      "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Surveyor",
-     "company": "Office of the Chief Conservator of Forests(CCFFD)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
-    },
-    {
-     "title": "Stenotypist cum-Computer Operator",
-     "company": "Office of the Chief Conservator of Forests(CCFFD)",
-     "loc": "",
-     "source": "Alljobs (Teletalk)"
     }
    ]
   },
   "noExperienceLevel": {
-   "count": 502,
-   "percent": 39
+   "count": 511,
+   "percent": 35
   },
   "noSkillFound": {
-   "count": 420,
-   "percent": 32
+   "count": 422,
+   "percent": 29
   },
   "noDeadline": {
-   "count": 75,
-   "percent": 6
+   "count": 74,
+   "percent": 5
   },
   "noSalary": {
-   "count": 1112,
-   "percent": 85
+   "count": 1255,
+   "percent": 87
   },
   "topUnclassifiedTitles": [
    {
@@ -439,6 +444,17 @@
      "Product"
     ],
     "suggestion": "add \"senior product manager, vendor products\" to syn of role \"social\" (Social Media Manager) in src/taxonomy.js"
+   },
+   {
+    "title": "House Mothers",
+    "count": 1,
+    "sources": [
+     "NextJobz"
+    ],
+    "portalCategory": [
+     "Caregiver/Nanny"
+    ],
+    "suggestion": "no close role; may need a new role in src/taxonomy.js"
    }
   ],
   "note": "suggestion lines are proposals only; src/taxonomy.js is never changed by the robot"
