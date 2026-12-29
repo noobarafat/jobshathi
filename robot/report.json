@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-29T10:51:47+06:00",
-  "finishedAt": "2026-12-29T10:54:54+06:00",
-  "newPostsCollected": 75,
-  "postsInFile": 1491,
-  "fileBytes": 1055955
+  "startedAt": "2026-12-29T21:56:14+06:00",
+  "finishedAt": "2026-12-29T22:06:08+06:00",
+  "newPostsCollected": 262,
+  "postsInFile": 1729,
+  "fileBytes": 1239557
  },
  "size": {
-  "fileBytes": 1055955,
-  "downloadBytes": 156042,
+  "fileBytes": 1239557,
+  "downloadBytes": 187002,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 75,
-  "alljobs": 0,
+  "nextjobz": 251,
+  "alljobs": 11,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -32,8 +32,8 @@
   "ts-kazsoftware": 0
  },
  "postsInFilePerSource": {
-  "Alljobs (Teletalk)": 319,
-  "NextJobz": 1092,
+  "Alljobs (Teletalk)": 330,
+  "NextJobz": 1319,
   "Himalayas": 6,
   "SmartRecruiters": 32,
   "Jobicy": 3,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 75
+   "collected": 251
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 0
+   "collected": 11
   },
   {
    "id": "remote",
@@ -141,8 +141,9 @@
    "type": "freshteam",
    "enabled": true,
    "how": "career page, then each job page's schema.org data",
-   "listed": 9,
-   "collected": 0
+   "listed": 0,
+   "collected": 0,
+   "note": "lists nothing now; kept its 9 posts in case the page changed"
   },
   {
    "id": "ft-technext",
@@ -224,8 +225,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 75,
-  "postsWithSkills": 54,
+  "postsRead": 251,
+  "postsWithSkills": 188,
   "ran": true
  },
  "governmentPlaces": {
@@ -235,11 +236,11 @@
   "stillWithoutPlace": 261
  },
  "slim": {
-  "websiteLeftOut": 11,
-  "educationShortened": 27,
+  "websiteLeftOut": 42,
+  "educationShortened": 56,
   "educationLeftLong": 2,
   "keptLongToKeepMatching": 2,
-  "skillsMovedToKeywords": 0
+  "skillsMovedToKeywords": 7
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -277,8 +278,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 77,
-  "alljobs.teletalk.com.bd": 3,
+  "nextjobz.com.bd": 253,
+  "alljobs.teletalk.com.bd": 14,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -294,11 +295,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1491,
-  "engineReadMs": 1024,
+  "postsRead": 1729,
+  "engineReadMs": 1354,
   "postsPerSource": {
-   "Alljobs (Teletalk)": 319,
-   "NextJobz": 1092,
+   "Alljobs (Teletalk)": 330,
+   "NextJobz": 1319,
    "Himalayas": 6,
    "SmartRecruiters": 32,
    "Jobicy": 3,
@@ -308,15 +309,15 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1014,
-   "category": 247,
-   "keyword": 207,
+   "title": 1178,
+   "category": 277,
+   "keyword": 244,
    "spelling": 10,
-   "none": 3,
-   "skills": 10
+   "none": 4,
+   "skills": 16
   },
   "noFieldFound": {
-   "count": 3,
+   "count": 4,
    "percent": 0,
    "examples": [
     {
@@ -333,16 +334,21 @@
      "title": "House Mothers",
      "company": "Asian University for Women (AUW)",
      "source": "NextJobz"
+    },
+    {
+     "title": "জোনাল ম্যানেজার",
+     "company": "Mousumi",
+     "source": "NextJobz"
     }
    ]
   },
   "noRoleFound": {
-   "count": 286,
+   "count": 332,
    "percent": 19
   },
   "noLocationFound": {
    "count": 290,
-   "percent": 19,
+   "percent": 17,
    "examples": [
     {
      "title": "Driver",
@@ -407,20 +413,20 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 515,
-   "percent": 35
+   "count": 546,
+   "percent": 32
   },
   "noSkillFound": {
-   "count": 424,
-   "percent": 28
+   "count": 446,
+   "percent": 26
   },
   "noDeadline": {
    "count": 74,
-   "percent": 5
+   "percent": 4
   },
   "noSalary": {
-   "count": 1305,
-   "percent": 88
+   "count": 1539,
+   "percent": 89
   },
   "topUnclassifiedTitles": [
    {
@@ -453,6 +459,17 @@
     ],
     "portalCategory": [
      "Caregiver/Nanny"
+    ],
+    "suggestion": "no close role; may need a new role in src/taxonomy.js"
+   },
+   {
+    "title": "জোনাল ম্যানেজার",
+    "count": 1,
+    "sources": [
+     "NextJobz"
+    ],
+    "portalCategory": [
+     "Leather / Jute / Footwear"
     ],
     "suggestion": "no close role; may need a new role in src/taxonomy.js"
    }
