@@ -1,20 +1,20 @@
 {
  "run": {
-  "startedAt": "2026-12-29T21:56:14+06:00",
-  "finishedAt": "2026-12-29T22:06:08+06:00",
-  "newPostsCollected": 262,
-  "postsInFile": 1729,
-  "fileBytes": 1239557
+  "startedAt": "2026-12-30T09:42:20+06:00",
+  "finishedAt": "2026-12-30T09:44:15+06:00",
+  "newPostsCollected": 39,
+  "postsInFile": 1642,
+  "fileBytes": 1168476
  },
  "size": {
-  "fileBytes": 1239557,
-  "downloadBytes": 187002,
+  "fileBytes": 1168476,
+  "downloadBytes": 176412,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 251,
-  "alljobs": 11,
+  "nextjobz": 39,
+  "alljobs": 0,
   "remote": 0,
   "sr-polygon": 0,
   "sr-nagorik": 0,
@@ -33,7 +33,7 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 330,
-  "NextJobz": 1319,
+  "NextJobz": 1232,
   "Himalayas": 6,
   "SmartRecruiters": 32,
   "Jobicy": 3,
@@ -43,11 +43,11 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 103,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 24,
+  "merged": 23,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -60,13 +60,13 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 251
+   "collected": 39
   },
   {
    "id": "alljobs",
    "type": "alljobs",
    "enabled": true,
-   "collected": 11
+   "collected": 0
   },
   {
    "id": "remote",
@@ -225,8 +225,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 251,
-  "postsWithSkills": 188,
+  "postsRead": 39,
+  "postsWithSkills": 26,
   "ran": true
  },
  "governmentPlaces": {
@@ -236,11 +236,11 @@
   "stillWithoutPlace": 261
  },
  "slim": {
-  "websiteLeftOut": 42,
-  "educationShortened": 56,
+  "websiteLeftOut": 8,
+  "educationShortened": 20,
   "educationLeftLong": 2,
   "keptLongToKeepMatching": 2,
-  "skillsMovedToKeywords": 7
+  "skillsMovedToKeywords": 1
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -278,8 +278,8 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 253,
-  "alljobs.teletalk.com.bd": 14,
+  "nextjobz.com.bd": 41,
+  "alljobs.teletalk.com.bd": 3,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
@@ -295,11 +295,11 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1729,
-  "engineReadMs": 1354,
+  "postsRead": 1642,
+  "engineReadMs": 909,
   "postsPerSource": {
    "Alljobs (Teletalk)": 330,
-   "NextJobz": 1319,
+   "NextJobz": 1232,
    "Himalayas": 6,
    "SmartRecruiters": 32,
    "Jobicy": 3,
@@ -309,12 +309,12 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1178,
-   "category": 277,
-   "keyword": 244,
+   "title": 1131,
+   "category": 269,
+   "keyword": 214,
    "spelling": 10,
    "none": 4,
-   "skills": 16
+   "skills": 14
   },
   "noFieldFound": {
    "count": 4,
@@ -343,12 +343,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 332,
+   "count": 314,
    "percent": 19
   },
   "noLocationFound": {
-   "count": 290,
-   "percent": 17,
+   "count": 289,
+   "percent": 18,
    "examples": [
     {
      "title": "Driver",
@@ -413,20 +413,20 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 546,
-   "percent": 32
+   "count": 535,
+   "percent": 33
   },
   "noSkillFound": {
-   "count": 446,
-   "percent": 26
+   "count": 442,
+   "percent": 27
   },
   "noDeadline": {
    "count": 74,
-   "percent": 4
+   "percent": 5
   },
   "noSalary": {
-   "count": 1539,
-   "percent": 89
+   "count": 1453,
+   "percent": 88
   },
   "topUnclassifiedTitles": [
    {
