@@ -1,19 +1,19 @@
 {
  "run": {
-  "startedAt": "2026-12-30T09:42:20+06:00",
-  "finishedAt": "2026-12-30T09:44:15+06:00",
-  "newPostsCollected": 39,
-  "postsInFile": 1642,
-  "fileBytes": 1168476
+  "startedAt": "2026-12-30T21:30:30+06:00",
+  "finishedAt": "2026-12-30T21:36:31+06:00",
+  "newPostsCollected": 163,
+  "postsInFile": 1781,
+  "fileBytes": 1277116
  },
  "size": {
-  "fileBytes": 1168476,
-  "downloadBytes": 176412,
+  "fileBytes": 1277116,
+  "downloadBytes": 195701,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 39,
+  "nextjobz": 162,
   "alljobs": 0,
   "remote": 0,
   "sr-polygon": 0,
@@ -21,7 +21,7 @@
   "sr-gigalogy": 0,
   "sr-niftycoders": 0,
   "sr-portonics": 0,
-  "sr-optimizely": 0,
+  "sr-optimizely": 1,
   "lever-fieldnation": 0,
   "ft-shikho": 0,
   "ft-technext": 0,
@@ -33,9 +33,9 @@
  },
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 330,
-  "NextJobz": 1232,
-  "Himalayas": 6,
+  "NextJobz": 1371,
   "SmartRecruiters": 32,
+  "Himalayas": 6,
   "Jobicy": 3,
   "Lever": 11,
   "Remote OK": 3,
@@ -43,13 +43,13 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 103,
+  "expired": 0,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
   "merged": 23,
   "no_title": 0,
-  "closed_on_company_board": 0,
+  "closed_on_company_board": 1,
   "source_switched_off": 0,
   "held_for_review": 0,
   "over_size_limit": 0
@@ -60,7 +60,7 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 39
+   "collected": 162
   },
   {
    "id": "alljobs",
@@ -125,7 +125,7 @@
    "enabled": true,
    "how": "public career page, then each job page's schema.org data",
    "listed": 10,
-   "collected": 0
+   "collected": 1
   },
   {
    "id": "lever-fieldnation",
@@ -225,8 +225,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 39,
-  "postsWithSkills": 26,
+  "postsRead": 163,
+  "postsWithSkills": 126,
   "ran": true
  },
  "governmentPlaces": {
@@ -236,11 +236,11 @@
   "stillWithoutPlace": 261
  },
  "slim": {
-  "websiteLeftOut": 8,
-  "educationShortened": 20,
+  "websiteLeftOut": 14,
+  "educationShortened": 35,
   "educationLeftLong": 2,
   "keptLongToKeepMatching": 2,
-  "skillsMovedToKeywords": 1
+  "skillsMovedToKeywords": 0
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -278,12 +278,13 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 41,
+  "nextjobz.com.bd": 164,
   "alljobs.teletalk.com.bd": 3,
   "jobicy.com": 1,
   "remoteok.com": 1,
   "himalayas.app": 1,
   "careers.smartrecruiters.com": 11,
+  "jobs.smartrecruiters.com": 1,
   "api.lever.co": 1,
   "shikho.freshteam.com": 1,
   "technext.freshteam.com": 1,
@@ -295,13 +296,13 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1642,
-  "engineReadMs": 909,
+  "postsRead": 1781,
+  "engineReadMs": 828,
   "postsPerSource": {
    "Alljobs (Teletalk)": 330,
-   "NextJobz": 1232,
-   "Himalayas": 6,
+   "NextJobz": 1371,
    "SmartRecruiters": 32,
+   "Himalayas": 6,
    "Jobicy": 3,
    "Lever": 11,
    "Remote OK": 3,
@@ -309,12 +310,12 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 1131,
-   "category": 269,
-   "keyword": 214,
-   "spelling": 10,
+   "title": 1235,
+   "category": 277,
+   "keyword": 239,
+   "spelling": 11,
    "none": 4,
-   "skills": 14
+   "skills": 15
   },
   "noFieldFound": {
    "count": 4,
@@ -343,12 +344,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 314,
-   "percent": 19
+   "count": 328,
+   "percent": 18
   },
   "noLocationFound": {
-   "count": 289,
-   "percent": 18,
+   "count": 290,
+   "percent": 16,
    "examples": [
     {
      "title": "Driver",
@@ -413,20 +414,20 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 535,
-   "percent": 33
+   "count": 549,
+   "percent": 31
   },
   "noSkillFound": {
-   "count": 442,
-   "percent": 27
+   "count": 445,
+   "percent": 25
   },
   "noDeadline": {
    "count": 74,
-   "percent": 5
+   "percent": 4
   },
   "noSalary": {
-   "count": 1453,
-   "percent": 88
+   "count": 1592,
+   "percent": 89
   },
   "topUnclassifiedTitles": [
    {
