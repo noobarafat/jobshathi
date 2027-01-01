@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T09:58:06+06:00",
- "count": 1264,
+ "updatedAt": "2027-01-01T21:59:47+06:00",
+ "count": 1266,
  "jobs": [
   {
    "id": "alljobs:GJOB15867",
@@ -4236,6 +4236,42 @@
    "deadline": "2027-01-20",
    "source": "NextJobz",
    "url": "https://nextjobz.com.bd/gov-jobs/office-assistant-bd-government-job-PWG1797875787702"
+  },
+  {
+   "id": "nextjobz:IJOB202689315",
+   "title": "R&D And Sap Analyst",
+   "company": "EMEA Aspire Trading FZE",
+   "cat": "Information Technology (IT) / Software / Telecommunication",
+   "loc": "Dhaka",
+   "type": "Full-time",
+   "salary": "Negotiable",
+   "exp": "5-6 years",
+   "edu": "Master's or Bachelor's degree in Industrial Engineering or Technolog",
+   "req": "ERP, SAP Manage, Costing",
+   "postedAt": "2026-12-17",
+   "deadline": "2027-01-01",
+   "vacancies": 1,
+   "source": "NextJobz",
+   "url": "https://nextjobz.com.bd/jobs/rd-and-sap-analyst-dhaka-IJOB202689315",
+   "site": "https://nextjobz.com.bd/company/emea-aspire-trading-fze"
+  },
+  {
+   "id": "nextjobz:IJOB202689314",
+   "title": "Manager, Product Development & Merchandising",
+   "company": "EMEA Aspire Trading FZE",
+   "cat": "Commercial / Supply Chain / Procurement",
+   "loc": "Dhaka",
+   "type": "Full-time",
+   "salary": "Negotiable",
+   "exp": "10-14 years",
+   "edu": "Bachelor's degree or Diploma",
+   "req": "Merchandising, Product development",
+   "postedAt": "2026-12-17",
+   "deadline": "2027-01-01",
+   "vacancies": 1,
+   "source": "NextJobz",
+   "url": "https://nextjobz.com.bd/jobs/manager-product-development-merchandising-dhaka-IJOB202689314",
+   "site": "https://nextjobz.com.bd/company/emea-aspire-trading-fze"
   },
   {
    "id": "alljobs:GJOB15687",
