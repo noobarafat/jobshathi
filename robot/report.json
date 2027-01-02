@@ -1,19 +1,19 @@
 {
  "run": {
-  "startedAt": "2027-01-01T21:59:47+06:00",
-  "finishedAt": "2027-01-01T22:01:15+06:00",
-  "newPostsCollected": 27,
-  "postsInFile": 1266,
-  "fileBytes": 905063
+  "startedAt": "2027-01-02T09:39:03+06:00",
+  "finishedAt": "2027-01-02T09:40:28+06:00",
+  "newPostsCollected": 25,
+  "postsInFile": 1127,
+  "fileBytes": 794167
  },
  "size": {
-  "fileBytes": 905063,
-  "downloadBytes": 140565,
+  "fileBytes": 794167,
+  "downloadBytes": 121772,
   "budgetBytes": 358400,
   "withinBudget": true
  },
  "collectedPerSource": {
-  "nextjobz": 27,
+  "nextjobz": 25,
   "alljobs": 0,
   "remote": 0,
   "sr-polygon": 0,
@@ -34,7 +34,7 @@
  "postsInFilePerSource": {
   "Alljobs (Teletalk)": 225,
   "Himalayas": 7,
-  "NextJobz": 961,
+  "NextJobz": 822,
   "SmartRecruiters": 32,
   "Jobicy": 2,
   "Lever": 11,
@@ -43,11 +43,11 @@
   "Freshteam": 22
  },
  "removed": {
-  "expired": 0,
+  "expired": 142,
   "too_old": 0,
   "no_apply_link": 0,
   "asks_for_money": 0,
-  "merged": 25,
+  "merged": 22,
   "no_title": 0,
   "closed_on_company_board": 0,
   "source_switched_off": 0,
@@ -60,7 +60,7 @@
    "id": "nextjobz",
    "type": "nextjobz",
    "enabled": true,
-   "collected": 27
+   "collected": 25
   },
   {
    "id": "alljobs",
@@ -225,8 +225,8 @@
   }
  ],
  "keywords": {
-  "postsRead": 27,
-  "postsWithSkills": 13,
+  "postsRead": 25,
+  "postsWithSkills": 11,
   "ran": true
  },
  "governmentPlaces": {
@@ -240,7 +240,7 @@
   "educationShortened": 22,
   "educationLeftLong": 1,
   "keptLongToKeepMatching": 1,
-  "skillsMovedToKeywords": 0
+  "skillsMovedToKeywords": 2
  },
  "repaired": {
   "governmentCategoryAdded": 0
@@ -260,7 +260,7 @@
   }
  ],
  "pagesRead": {
-  "nextjobz.com.bd": 28,
+  "nextjobz.com.bd": 26,
   "alljobs.teletalk.com.bd": 3,
   "jobicy.com": 1,
   "remoteok.com": 1,
@@ -277,12 +277,12 @@
  "blockedByRobotsTxt": [],
  "requestsFailed": [],
  "matching": {
-  "postsRead": 1266,
-  "engineReadMs": 761,
+  "postsRead": 1127,
+  "engineReadMs": 543,
   "postsPerSource": {
    "Alljobs (Teletalk)": 225,
    "Himalayas": 7,
-   "NextJobz": 961,
+   "NextJobz": 822,
    "SmartRecruiters": 32,
    "Jobicy": 2,
    "Lever": 11,
@@ -291,12 +291,12 @@
    "Freshteam": 22
   },
   "classifiedHow": {
-   "title": 881,
-   "category": 196,
-   "keyword": 167,
+   "title": 791,
+   "category": 178,
+   "keyword": 137,
    "spelling": 9,
    "none": 2,
-   "skills": 11
+   "skills": 10
   },
   "noFieldFound": {
    "count": 2,
@@ -315,12 +315,12 @@
    ]
   },
   "noRoleFound": {
-   "count": 230,
+   "count": 208,
    "percent": 18
   },
   "noLocationFound": {
-   "count": 217,
-   "percent": 17,
+   "count": 219,
+   "percent": 19,
    "examples": [
     {
      "title": "Upper Division Assistant",
@@ -385,20 +385,20 @@
    ]
   },
   "noExperienceLevel": {
-   "count": 371,
-   "percent": 29
+   "count": 362,
+   "percent": 32
   },
   "noSkillFound": {
-   "count": 308,
-   "percent": 24
+   "count": 307,
+   "percent": 27
   },
   "noDeadline": {
    "count": 73,
    "percent": 6
   },
   "noSalary": {
-   "count": 1126,
-   "percent": 89
+   "count": 988,
+   "percent": 88
   },
   "topUnclassifiedTitles": [
    {
